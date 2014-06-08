@@ -1,1 +1,22 @@
 Welcome to the open-cultuur-data wiki!
+
+
+This wiki contains:
+- An overview of datasets that are available, available in the codebase and perhaps available in the API
+
+It does't contain:
+- General Readme - an overview of stuff
+- Installation. This is described in docs.opencultuurdata.nl
+- Contributing. This is described in.. contributing.md in the repo
+
+If you have:
+- Issues: use the issuetracker for bugs or feature requests
+- General questions: 
+*** Use the contact form on http://www.opencultuurdata.nl/contact/
+- Installation questions: 
+
+
+
+
+
+
