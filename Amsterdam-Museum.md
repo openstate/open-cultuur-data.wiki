@@ -42,3 +42,8 @@ The following information is available according to Dublin Core:
 In 2011, based on an OAI harvest a Linked Open Data set based on the Europeana Data Model (EDM) made available by the university:
 
 http://ckan.net/package/amsterdam-museum-as-edm-lod
+
+**Questions**
+
+Questions or comments about our data, please mail to Judith van Gent
+j.vangent@amsterdammuseum.nl
