@@ -10,10 +10,12 @@ It does't contain:
 - Contributing. This is described in.. contributing.md in the repo
 
 If you have:
-- Issues: use the issuetracker for bugs or feature requests
+- Issues: 
+Use the issuetracker for bugs or feature requests. Use the Label 
 - General questions: 
-*** Use the contact form on http://www.opencultuurdata.nl/contact/
+Use the issuetracker with the label  'balal'
 - Installation questions: 
+Use the issue tracker with the label 'bla'
 
 
 
