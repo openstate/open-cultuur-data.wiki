@@ -18,9 +18,9 @@ There is a separate website with documentation on the Adlib API: http://api.adli
 Examples of searches are:
 http://amdata.adlibsoft.com/wwwopac.ashx?database=AMcollect&search=creator=Helst*&=XMLTypegrouped
 
-The library database is open for reuse and hot AMlibrary:
+The library database is open for reuse and is called AMlibrary:
 
-http://amdata.adlibsoft.com/wwwopac.ashx?database=AMlibrary&search=title=Helst*&=XMLType grouped
+http://amdata.adlibsoft.com/wwwopac.ashx?database=AMlibrary&search=title=Helst*&=XMLType=grouped
 
 In the collection database (AMcollect) The following fields are available:
 
