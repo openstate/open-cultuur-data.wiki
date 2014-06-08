@@ -90,6 +90,39 @@ http://ahm.adlibsoft.com/oaix/oai.ashx?verb=ListRecords&metaDataPrefix=oai_dc
 
 The following information applies to Dublin Core available:
 
+<table>
+   <tr>
+      <td>
+         field 
+dc: identifier 
+dc: title 
+dc: creator 
+dc: subject 
+dc: description 
+dc: date 
+dc: type 
+dc: format 
+dc: language 
+dc: rights 
+dc: publisher
+      </td>
+      <td>
+         description 
+Each object has a unique object number. In addition, each record a separate record number. 
+Title of the object. An object may have multiple titles. 
+The manufacturer (s) of the object. Personal names are included. As "last name, first name" 
+Keywords that describe the image and / or the context of the object. 
+A description of the object. 
+The dating of the object. 
+Keyword that is the type of object being described. 
+The data for the dimensions of the object 
+Except some texts are all our metadata is Dutch. By default, this NL. 
+credit Line 
+Amsterdam Museum
+      </td>
+   </tr>
+</table>
+
 Linked Open Data
 
 In 2011, based on an OAI harvest a Linked Open Data set based on the Europeana Data Model (EDM) made available by the university:
