@@ -4,7 +4,7 @@ This is an overview off all datasets on culture data considered relevant for thi
 | ------------- |:-------------:| -----:|-----:| -----:|
 | Rijksmuseum    | Everything | YES | YES | Justin |
 |    Beeld en Geluid  | Open Beelden       |   YES | YES |  Justin |
-| Dutch National Archive | Bla    |    YES | YES |  Justin |
-| Open Archieven | Everything | ALMOST | NO | Justin |
-| [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Bla | ALMOST | NO| Justin |
+| Dutch National Archives | Bla    |    YES | YES |  Justin |
+| Open Archieven | Everything | ALMOST | NO | Bob |
+| [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Bla | ALMOST | NO| Breyten |
 
