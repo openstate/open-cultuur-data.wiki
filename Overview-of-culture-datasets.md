@@ -41,7 +41,7 @@ This is an overview off all datasets on culture data considered relevant for thi
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | NO | NO | Qualified | 
 | Rijksdienst voor het Cultureel Erfgoed | Library | NO | NO | Not qualified | 
 | Rijksmonumenten | API with info about Dutch national monuments | NO | NO | Not qualified |
-| Rijksmuseum | Collection database | YES | YES | Justin |
+| [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
 | Rijksmuseum van Oudheden | Collection database | NO | NO | Not Qualified |
 | Tropenmuseum | Collection database | NO | NO | Qualified |
 | Universiteitsbibliotheek Utrecht | Historical maps | NO | NO | Qualified
