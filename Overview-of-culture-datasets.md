@@ -1,4 +1,4 @@
-This is an overview off all datasets on culture data considered relevant for this project. Per dataset page technical information on how to retrieve the data are provided, as well as a license status. Also, if you plan on working on a specific dataset, add your name to the dataset page and make an issue assigned.
+This is an overview off all datasets on culture data considered relevant for this project. Per dataset page technical information on how to retrieve the data are provided, as well as a license status. Also, if you plan on working on a specific dataset, submit an issue mentioning your self and the label 'data'.
 
 
 Datasets currently in the production API 
