@@ -1,6 +1,6 @@
 # Amsterdam Museum
 
-The dataset of the Amsterdam Museum consists of metadata and images from the collection of the city of Amsterdam.
+The dataset of the [Amsterdam Museum](http://www.amsterdammuseum.nl/open-data) consists of metadata and images from the collection of the city of Amsterdam.
 
 The dataset is available in three different ways: with the Adlib API that produces XML data via the OAI / PMH protocol and as Linked Open Dataset.
 See below for details of the various accesses.
@@ -8,6 +8,7 @@ See below for details of the various accesses.
 All object descriptions (metadata) to be made available under [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) and images (content) are [Public Domain](http://creativecommons.org/publicdomain/mark/1.0/deed.en). This means that the data may be copied, modified, distributed and executed., Without the consent of the Amsterdam Museum The museum appreciates to be used as a source of information. Called The source is Amsterdam Museum.
 
 **Adlib API**
+
 http://amdata.adlibsoft.com/wwwopac.ashx
 
 The database can be searched with the result XML files. Using the Adlib API The data objects are more extensive than those harvested. Using the OAI-PMH
