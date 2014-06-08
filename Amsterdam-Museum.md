@@ -1,4 +1,4 @@
-<strong>Amsterdam Museum Collectie</strong>
+# Amsterdam Museum Collectie
 De dataset van het Amsterdam Museum bestaat uit de metadata en de afbeeldingen van de collectie van de stad Amsterdam. De collectie omvat ruim 70.000 objecten vanaf de middeleeuwen tot nu en varieert van kunstvoorwerpen tot alledaagse objecten.
 Slechts 20% van de collectie is in het museum tentoongesteld. Sinds 2010 staat de <a title="AM collectie online" href="http://collectie.amsterdammuseum.nl" target="_blank">collectiedatabase online</a>.
 
