@@ -3,7 +3,7 @@ This is an overview off all datasets on culture data considered relevant for thi
 | Institution | Dataset | Master | API | Accountable | 
 | ------------- |:-------------:| -----:|-----:| -----:|
 | [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Collection database | REV | NO| Breyten |
-| Amsterdam Museum | Fashion collection (subset) | NO | NO | Breyten | 
+| Amsterdam Museum | Fashion collection (subset) | NO | NO | Not qualified | 
 | Arts Holland | Touristic info Uitburo | REV | NO | Dutchcoders |
 | Archief Eemland | Historical maps and design drawings | NO | NO | Kevin |
 | Centraal Museum | Fashion collection | REV| NO | Bennokr | 
