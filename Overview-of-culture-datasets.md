@@ -7,4 +7,7 @@ This is an overview off all datasets on culture data considered relevant for thi
 | Dutch National Archives | Bla    |    YES | YES |  Justin |
 | Open Archieven | Everything | ALMOST | NO | Bob |
 | [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Bla | ALMOST | NO| Breyten |
+| Centraal Museum | Bla | ALMOST | NO | Bennokr |
+| Artsholland | Bla | ALMOST | NO | Dutchcoders |
+
 
