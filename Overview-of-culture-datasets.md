@@ -24,7 +24,7 @@ This is an overview off all datasets on culture data considered relevant for thi
 | Koninklijke Bibliotheek | Medieval Illuminated Manuscripts | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | Watermarks | NO | NO | Qualified | 
-| Nationaal Archief | Photos | YES | YES | Justin | 
+| [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---foto's) | Photos | YES | YES | Justin | 
 | Nationaal Archief | Scans of archives | NO | NO | Qualified | 
 | Nationaal Archief | Historical maps | NO | NO | Qualified | 
 | Nationaal Archief | Indexes | NO | NO | Not qualified | 
