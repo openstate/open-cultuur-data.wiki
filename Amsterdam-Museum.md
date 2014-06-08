@@ -15,72 +15,15 @@ The database can be searched with the result XML files. Using the Adlib API The 
 There is a separate website with documentation on the Adlib API: http://api.adlibsoft.com/site/
 
 Examples of searches are:
-http://amdata.adlibsoft.com/wwwopac.ashx?database=AMcollect&search=creator=Helst * & = XMLType grouped
+http://amdata.adlibsoft.com/wwwopac.ashx?database=AMcollect&search=creator=Helst*&=XMLTypegrouped
 
 The library database is open for reuse and hot AMlibrary:
 
-http://amdata.adlibsoft.com/wwwopac.ashx?database=AMlibrary&search=title=Helst * & = XMLType grouped
+http://amdata.adlibsoft.com/wwwopac.ashx?database=AMlibrary&search=title=Helst*&=XMLType grouped
 
 In the collection database (AMcollect) The following fields are available:
 
-<table>
-   <tr>
-      <td>
-         field
-         <priref>
-         <object_number>
-         <title>
-         <creator>
-         <production.date.start> 
-         <production.date.end>
-         <object_name>
-         <object_category>
-         <description>
-         <content.motif.general>
-         <content.subject>
-         <content.person.name>
-         <association.subject>
-         <association.person.name>
-         <material>
-         <technique>
-         <dimension>
-         <related_object.reference>
-         <acquisition.date>
-         <acquisition.method>
-         <AHMteksten>
-         <documentation>
-         <reproduction>
-      </td>
-      <td>
-         description
-         The priref is the record number of the object and the unique identifier in the database
-         Each object has a unique object number
-         The title of the object. An object may have multiple titles.
-         The author (s) of the object.
-         Personal names are listed as "last name, first name"
-         The start date of manufacture.
-         The end date of manufacture. If this is the same as the start date, it is a precise dating.
-         Keyword that is the type of object being described.
-         The sub-collection where the object is part of.
-         Description of the object.
-         Keywords which the image is described.
-         Name of the person depicted
-         Keyword that is the context of the object is described
-         Name of a person to the object
-         Keywords with which the material is referred to
-         Keywords that the technique is referred
-         Data on the size of the object
-         A link to the item number of another object in the dataset
-         The date of acquisition of the object
-         The way in which the object has fallen in the collection.
-         Texts about the object. This allows multiple texts, in both Dutch and English.
-         Details of the publication in which the object is known. The title of the publication is a link to the library database (AMlibrary).
-         Link to the image of the object.
-         http://ahm.adlibsoft.com/ahmimages/
-         replace ".. \ .. \ that \ collection \ images \ 'in the object records with the above (and replace the slashes)
-      </td>
-   </tr>
-</table>
+<table><tbody><tr><td valign="top" width="210"><p><strong><span>veld</span></strong><span></span></p></td><td valign="top" width="420"><p><strong><span>beschrijving</span></strong><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span class="apple-style-span"><span>&lt;priref&gt;</span></span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De priref is het recordnummer van het object en de unieke identifier in de database</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;object_number&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Ieder object heeft een uniek objectnummer </span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;title&gt;</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De titel van het object. Een object kan meerdere titels hebben.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;creator&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De maker(s) van het object. <br>Persoonsnamen zijn als ‘achternaam, voornaam’ opgenomen</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;production.date.start&gt;</span><span>&nbsp;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De begindatum van vervaardiging. </span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;production.date.end&gt;</span></p><p class="MsoNormal"><span>&nbsp;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De einddatum van vervaardiging. Indien deze dezelfde is als de begindatum, gaat het om een precieze datering.</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;object_name&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Trefwoord waarmee het soort object wordt omschreven.</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;object_category&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De deelcollectie waar het object onderdeel van is.</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;description&gt;</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Beschrijving van het object. </span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span class="apple-style-span"><span>&lt;content.motif.general&gt;</span></span></p><p class="MsoNormal"><span>&lt;content.subject&gt;</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Trefwoorden waarmee de afbeelding wordt omschreven.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span class="apple-style-span"><span>&lt;content.person.name&gt;</span></span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Naam van de afgebeelde persoon</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;association.subject&gt;</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Trefwoord waarmee de context van het object wordt omschreven</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span class="apple-style-span"><span>&lt;association.person.name&gt;</span></span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Naam van een persoon die aan het object </span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;material&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Trefwoorden waarmee het materiaal wordt aangeduid</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;technique&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Trefwoorden waarmee de techniek wordt aangeduid</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;dimension&gt;<span class="apple-style-span"></span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Gegevens over de afmetingen van het object</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;related_object.reference&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Een link naar het objectnummer van een ander object binnen de dataset</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;acquisition.date&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De datum van verwerving van het object</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;acquisition.method&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De manier waarop het object in de collectie is terechtgekomen.</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;AHMteksten&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Teksten over het object. Dit kunnen meerdere teksten zijn, in zowel het Nederlands als in het Engels.</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;documentation&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Gegevens van de publicatie waarin het object wordt genoemd. De titel van de publicatie is een link naar de bibliotheekdatabase (AMlibrary).</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>&lt;reproduction&gt;</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Link naar de afbeelding van het object. </span></p><p class="MsoNormal"><span>http://ahm.adlibsoft.com/ahmimages/</span></p><p class="MsoNormal"><span>vervang '..\..\dat\collectie\images\' in de object records met bovenstaand (en vervang de slashes)</span></p><p class="MsoNormal"><span>&nbsp;</span></p></td></tr></tbody></table>
 
 OAI-PMH
 http://ahm.adlibsoft.com/oaix/oai.ashx
@@ -90,38 +33,7 @@ http://ahm.adlibsoft.com/oaix/oai.ashx?verb=ListRecords&metaDataPrefix=oai_dc
 
 The following information applies to Dublin Core available:
 
-<table>
-   <tr>
-      <td>
-         field 
-dc: identifier 
-dc: title 
-dc: creator 
-dc: subject 
-dc: description 
-dc: date 
-dc: type 
-dc: format 
-dc: language 
-dc: rights 
-dc: publisher
-      </td>
-      <td>
-         description 
-Each object has a unique object number. In addition, each record a separate record number. 
-Title of the object. An object may have multiple titles. 
-The manufacturer (s) of the object. Personal names are included. As "last name, first name" 
-Keywords that describe the image and / or the context of the object. 
-A description of the object. 
-The dating of the object. 
-Keyword that is the type of object being described. 
-The data for the dimensions of the object 
-Except some texts are all our metadata is Dutch. By default, this NL. 
-credit Line 
-Amsterdam Museum
-      </td>
-   </tr>
-</table>
+<table class="MsoNormalTable" width="630" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td valign="top" width="210"><p><span><strong>veld</strong></span></p></td><td valign="top" width="420"><p><span><strong>beschrijving</strong></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:identifier</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Ieder object heeft een uniek objectnummer. Daarnaast heeft ieder record een apart recordnummer.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:title</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Titel van het object. Een object kan meerdere titels hebben.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:creator</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De vervaardiger(s) van het object. Persoonsnamen zijn als ‘achternaam, voornaam’ opgenomen.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:subject</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Trefwoorden die de afbeelding en/of de context van het object beschrijven.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:description</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Een<span>&nbsp; </span>beschrijving van het object.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:date</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De datering van het object. </span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:type</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Trefwoord waarmee het soort object wordt omschreven.</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:format</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>De gegevens mbt de afmetingen van het object</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:language</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Behalve sommige teksten zijn alle onze metadata is het Nederlands. Standaard staat hier NL.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:rights</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Creditline</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:publisher</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Amsterdam Museum</span></p></td></tr></tbody></table>
 
 Linked Open Data
 
