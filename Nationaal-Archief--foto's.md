@@ -4,7 +4,7 @@ The Nationaal Archief manages a photo collection of some 14 million copies. Appr
 
 The majority of open data images is available under CC-BY-SA license, but here and there also some older material is present which is available in the Public Domain.
 
-The material can be accessed via the OpenSearch Api from the National Archives.
+The material can be accessed via the OpenSearch API from the Nationaal Archief.
 
 <span style="text-decoration: underline"><strong>Characteristics</strong></span>
 
