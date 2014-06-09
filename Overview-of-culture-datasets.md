@@ -1,6 +1,8 @@
 This is an alphabetical overview of all datasets on culture data considered relevant for this project (from www.opencultuurdata.nl/datasets).
 
-Per dataset page technical information on how to retrieve the data is provided, as well as a license status. Available mapping information for each dataset is found here: https://docs.google.com/spreadsheets/d/1Wu2nGtOrzdQQ4xFT3YU955qzCKj43Do-_0qBbecchO0/edit#gid=0.
+Per dataset page technical information on how to retrieve the data is provided, as well as a license status. 
+
+Available mapping information for each dataset is found here: https://docs.google.com/spreadsheets/d/1Wu2nGtOrzdQQ4xFT3YU955qzCKj43Do-_0qBbecchO0/edit#gid=0.
 
 If you plan on working on a specific dataset, submit an issue mentioning yourself and the label 'data'.
 
