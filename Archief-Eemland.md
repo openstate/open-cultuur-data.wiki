@@ -4,6 +4,16 @@ Een selectie van 2000(meta data en digitale beelden) kaarten, stadsplannen, plat
 De complete dataset is op te vragen via deze link:
 http://gam.pictura-dp.nl/api/opensearch/?q=*:*
 
+Voor elk object is een scan beschikbaar. Via OpenSearch is de permalink naar het object te vinden. Het unieke ID is hierin opgenomen. Een voorbeeld van een permalink. http://www.archiefeemland.nl/collectie/kaarten-en-ontwerptekeningen/detail?id=01442b82-59a4-627e-800f-c63de74fc109.
+
+We bieden drie verschillende formaten aan van het object namelijk 150×150, 500×500 en 1500×1500.
+
+De opbouw van de link is als volgt:
+ttp://images.memorix.nl/gam/thumb/formaatxformaat/idinvoegen.jpg.
+
+Een voorbeeld:
+http://images.memorix.nl/gam/thumb/1500×1500/782fa05f-10f1-6d29-7f3b-1f2474ae9073.jpg. De link sluit je af met de extensie .jpg
+
 |DC:description|opensearch.mapping.ko_beschrijving|Beschrijving van het object.|
 | ------------- |:-------------:| -----------:|
 |DC:date|opensearch.mapping.ko_inhoudsdatering|Dit veld bevat de inhoudsdatering van een object.|
