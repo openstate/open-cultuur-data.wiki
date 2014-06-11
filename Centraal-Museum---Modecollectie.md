@@ -10,36 +10,23 @@ http://cmu.adlibhosting.com/wwwopacximages/wwwopac.ashx?command=getcontent&serve
 | Velden |  Omschrijving | 
 | ------------- |:-------------:|
 institution.name|Instellingsnaam: Centraal Museum|
-|
 collection|Afdeling binnen het museum – in dit geval ‘kostuums’|
 object_name|Trefwoord (bv. ‘jurk’, ‘schoen’ etc – vaak meer dan 1 per object)|
 title|Titel|
 Creator|Naam (mode)ontwerper (bv ’Molenaar, Frans’)|
-|
 Creator.role|Rol van de maker (bv ‘ontwerper’, ‘naaister’)|
-|
 Creator.qualifier|Kwalificatie (bv ‘naar’, of ‘school van’)|
 Dimension.type|Soort afmeting (bv ‘hoogte’)|
-|
 Dimension.value|Waarde afmeting (bv ‘6’)|
-|
 Dimension.unit|Eenheid afmeting (bv ‘cm’)|
 Techiek.vrije.tekst|Beschrijving van techniek (bv ‘bedrukte katoen’)|
-|
 Material|Trefwoord materiaal (bv ‘katoen’)|
 Object_number|Inventarisnummer binnen de museumcollectie|
 Reproduction.identifier_URL|Verwijzing naar afbeelding|
 Production.date.start|Begindatum vervaardiging (jjjj-mm-dd)|
-|
 Production.date.end|Einddatum vervaardiging (jjjj-mm-dd)|
-|
-|
 Acquisition.method|Hoe het museum het object heeft verkregen (bv ‘schenking’)|
-|
 Acquisition.date|Wanneer het museum het object heeft gekregen (alleen jjjj weergeven)|
-|
 |Opmerkingen|
-|
 Notes|Publiekstekst (maar 66 keer ingevuld)|
-|
 Label.text|
