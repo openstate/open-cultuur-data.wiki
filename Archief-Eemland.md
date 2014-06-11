@@ -1,6 +1,6 @@
 Een selectie van 2000(meta data en digitale beelden) kaarten, stadsplannen, plattegronden, overzichtkaarten en ontwerptekeningen van de periode 1553-ca. tot 1985 is gedigitaliseerd en opengesteld.
 
-# Dataset
+## Dataset
 De complete dataset is op te vragen via deze link:
 http://gam.pictura-dp.nl/api/opensearch/?q=*:*
 
@@ -28,8 +28,8 @@ http://images.memorix.nl/gam/thumb/1500×1500/782fa05f-10f1-6d29-7f3b-1f2474ae90
 |DC:coverage|opensearch.mapping.ko_gemeente|Betreft het gebied van de gemeente(n) die zichtbaar is op de kaarten en of ontwerptekeningen.|
 |opensearch.mapping.ko_locatie|DC:coverage bevat ook informatie over de specifieke locatie van het object.|
 
-# Licentie
+## Licentie
 oor de collectie kaarten en ontwerptekeningen geldt de licentie Creative Commons Naamsvermelding-GelijkDelen, voor de metadata geldt een CC0 1.0 Universeel Publieke Domein Dedicatie (CC0 1.0).
 
-# Contact
+## Contact
 Als er vragen en/of opmerkingen zijn, neem dan contact met ons op: archiefeemland@amersfoort.nl t.a.v. Tessa van Santen.
