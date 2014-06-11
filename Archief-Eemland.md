@@ -2,6 +2,7 @@ Een selectie van 2000(meta data en digitale beelden) kaarten, stadsplannen, plat
 | Institution | Dataset | Master | API | Accountable | 
 
 |DC:description|opensearch.mapping.ko_beschrijving|Beschrijving van het object.|
+| ------------- |:-------------:| -----------:|
 |DC:date|opensearch.mapping.ko_inhoudsdatering|Dit veld bevat de inhoudsdatering van een object.|
 |DC:format|opensearch.mapping.ko_formaat_h_x_b|Bevat het fysieke formaat van het object.|
 |DC:type|opensearch.mapping.ko_techniek_en_materiaal|Bevat informatie over de techniek en materiaal soorten van een object.|
