@@ -1,11 +1,11 @@
 550.000 images from the Dutch RCE from the past 150 jaar years 
 
-# De Adlib API:
-Het adres: http://cultureelerfgoed.adlibsoft.com/harvest/wwwopac.ashx
-Meer informatie over de AdlibAPI is te vinden op: http://api.adlibsoft.com/site/
+# Adlib API:
+* http://cultureelerfgoed.adlibsoft.com/harvest/wwwopac.ashx
+* docs: http://api.adlibsoft.com/site/
 
-Afbeeldingen: De RCE heeft een “filter” (pointer 1009) ingesteld voor wat betreft de metadata en uit welke dataset (images) gegevens getoond worden.
-De url is: http://cultureelerfgoed.adlibsoft.com/harvest/wwwopac.ashx?database=images&search=pointer%201009%20
+_Afbeeldingen: De RCE heeft een “filter” (pointer 1009) ingesteld voor wat betreft de metadata en uit welke dataset (images) gegevens getoond worden._
+_De url is: http://cultureelerfgoed.adlibsoft.com/harvest/wwwopac.ashx?database=images&search=pointer%201009%20_
 
 Zoekvoorbeelden:
 http://cultureelerfgoed.adlibsoft.com/harvest/wwwopac.ashx?database=images&search=pointer%201009%20and%20BE=”interieur”&limit=10&xmltype=grouped
@@ -16,10 +16,9 @@ TABLE MAPPING ADLIB!!!
 
 # OAI/PMH:
 
-Via het OAI-PMH protocol is de hele collectie als XMLbestand op te vragen.
-Afbeeldingen: http://cultureelerfgoed.adlibsoft.com/oaiapi/oai.ashx?verb=listRecords&Set=fotos&metadataPrefix=oai_dc
+* http://cultureelerfgoed.adlibsoft.com/oaiapi/oai.ashx?verb=listRecords&Set=fotos&metadataPrefix=oai_dc
+* 
 
-De volgende gegevens zijn volgens Dublin Core beschikbaar:
 IN DEZE TABEL MAPPING OOK TOEVOEGEN
 veld	beschrijving
 dc:identifier	Ieder object heeft een uniek objectnummer. Daarnaast heeft ieder record een apart recordnummer. En de UUID’s
