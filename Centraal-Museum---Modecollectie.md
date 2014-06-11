@@ -29,3 +29,9 @@ Acquisition.method|Hoe het museum het object heeft verkregen (bv ‘schenking’
 Acquisition.date|Wanneer het museum het object heeft gekregen (alleen jjjj weergeven)|
 Opmerkingen|Notes|
 Publiekstekst (maar 66 keer ingevuld)| Label.text|
+
+## Licentie
+Alle objectbeschrijvingen (metadata) worden onder CC0 beschikbaar gesteld, de afbeeldingen (content) zijn Publiek Domein of worden onder CC0 beschikbaar gesteld als de afbeelding nog auteursrechtelijk beschermd is. Het museum stelt het op prijs om genoemd te worden als bron van informatie. De juiste notatie is: Bron: Centraal Museum, Utrecht. Graag vernemen we welke toepassingen er met de data zijn ontwikkeld via mverduijn@centraalmuseum.nl / bsighem@centraalmuseum.nl
+
+## Contact
+Contactpersonen: Marije Verduijn, mverduijn@centraalmuseum.nl, 030 2362342 en Bonny van Sighem, bsighem@centraalmuseum.nl, 030 2362339
