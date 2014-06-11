@@ -7,6 +7,7 @@ http://watermark.kb.nl/
 * de afbeeldingen (JPG)
 * metadata-harvest-API op basis van OAI-PMH
 * zoek-API op basis van SRU
+
 Uitleg: http://www.kb.nl/sites/default/files/docs/Techniek-WILC.pdf
 
 ## Licentie
