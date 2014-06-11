@@ -1,7 +1,7 @@
 This is an alphabetical overview of all datasets on culture data considered relevant for this project (from www.opencultuurdata.nl/datasets).
 
-* Master: Code is merged in to Masterbranche
-* API: Data is exposed through production API on api.opencultuurdata.nl
+* **Master**: Code is merged in to Masterbranche
+* **API**: Data is exposed through production API on api.opencultuurdata.nl
 
 Available mapping information for each dataset is found here: https://docs.google.com/spreadsheets/d/1Wu2nGtOrzdQQ4xFT3YU955qzCKj43Do-_0qBbecchO0/edit#gid=0.
 
