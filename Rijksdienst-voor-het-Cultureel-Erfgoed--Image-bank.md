@@ -7,27 +7,8 @@ Meer informatie over de AdlibAPI is te vinden op: http://api.adlibsoft.com/site/
 Afbeeldingen: De RCE heeft een “filter” (pointer 1009) ingesteld voor wat betreft de metadata en uit welke dataset (images) gegevens getoond worden.
 De url is: http://cultureelerfgoed.adlibsoft.com/harvest/wwwopac.ashx?database=images&search=pointer%201009%20
 
-De belangrijkste velden die doorzoekbaar zijn:
-BE = description = Beschrijving
-ip = content.subject = trefwoord
-
 Zoekvoorbeelden:
 http://cultureelerfgoed.adlibsoft.com/harvest/wwwopac.ashx?database=images&search=pointer%201009%20and%20BE=”interieur”&limit=10&xmltype=grouped
-
-Om te zoeken op plaats, provincie, of monumentnummer, kunt u de volgende velden gebruiken
-mD = monument.nummer = monumentnummer
-Mn = monument.naam = naam van het monument
-mA = monument.provincie = provincie
-mE = monument.gemeente = gemeente
-mB = monument.plaats = plaats
-mS = monument.straat = straat
-mH = monument.huisnummer = huisnummer
-mU = monument.huisnummer.toevoeging = toevoeging huisnummer
-MU = monument.postcode = postcode
-
-Zoekvoorbeelden:
-http://cultureelerfgoed.adlibsoft.com/harvest/wwwopac.ashx?database=images&search=pointer%201009%20and%20BE=%22interieur%22&limit=10&xmltype=grouped
-Alle afbeeldingen waarin de beschrijving begint met interieur
 
 TABLE MAPPING ADLIB!!!
 
