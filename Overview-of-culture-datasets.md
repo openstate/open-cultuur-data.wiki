@@ -12,7 +12,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Collection database | YES | YES | Breyten |
 | [Arts Holland](https://github.com/openstate/open-cultuur-data/wiki/Arts-Holland) | Touristic info Uitburo | REV | NO | Dutchcoders |
 | [Archief Eemland] (https://github.com/openstate/open-cultuur-data/wiki/Archief-Eemland) | Historical maps and design drawings | NO | NO | Kevin |
-| Centraal Museum | Fashion collection | REV| NO | Bennokr | 
+| [Centraal Museum] (https://github.com/openstate/open-cultuur-data/wiki/Centraal-Museum---Modecollectie) | Fashion collection | REV| NO | Bennokr | 
 | Erfgoed Leiden | Image bank | NO | NO | Qualified | 
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
 | Fries Museum | Fashion collection | NO | NO | Qualified | 
