@@ -10,7 +10,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Institution | Dataset | Master | API | Accountable | 
 | ------------- |:-------------:| -----:|-----:| -----:|
 | [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Collection database | YES | YES | Breyten |
-| Arts Holland | Touristic info Uitburo | REV | NO | Dutchcoders |
+| [Arts Holland](https://github.com/openstate/open-cultuur-data/wiki/Arts-Holland) | Touristic info Uitburo | REV | NO | Dutchcoders |
 | Archief Eemland | Historical maps and design drawings | NO | NO | Kevin |
 | Centraal Museum | Fashion collection | REV| NO | Bennokr | 
 | Erfgoed Leiden | Image bank | NO | NO | Qualified | 
