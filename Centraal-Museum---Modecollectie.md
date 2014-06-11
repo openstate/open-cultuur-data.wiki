@@ -27,6 +27,6 @@ Production.date.start|Begindatum vervaardiging (jjjj-mm-dd)|
 Production.date.end|Einddatum vervaardiging (jjjj-mm-dd)|
 Acquisition.method|Hoe het museum het object heeft verkregen (bv ‘schenking’)|
 Acquisition.date|Wanneer het museum het object heeft gekregen (alleen jjjj weergeven)|
-|Opmerkingen|
+Opmerkingen|
 Notes|Publiekstekst (maar 66 keer ingevuld)|
 Label.text|
