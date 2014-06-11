@@ -8,7 +8,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 
 | Institution | Dataset | Master | API | Accountable | 
 | ------------- |:-------------:| -----:|-----:| -----:|
-| [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Collection database | REV | NO| Breyten |
+| [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Collection database | YES | YES | Breyten |
 | Amsterdam Museum | Fashion collection (subset) | NO | NO | Disqualified | 
 | Arts Holland | Touristic info Uitburo | REV | NO | Dutchcoders |
 | Archief Eemland | Historical maps and design drawings | NO | NO | Kevin |
