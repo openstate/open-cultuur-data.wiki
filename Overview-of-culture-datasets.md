@@ -16,7 +16,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | NO | NO | Qualified | 
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
 | [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | NO | NO | Qualified | 
-| Groene Hart Archieven | Historical maps | NO | NO | Qualified | 
+| [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | Medieval Illuminated Manuscripts | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | Watermarks | NO | NO | Qualified | 
