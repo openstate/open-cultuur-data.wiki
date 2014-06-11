@@ -16,8 +16,6 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | NO | NO | Qualified | 
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
 | [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | NO | NO | Qualified | 
-| Gemeentearchief Tholen | Genealogy 1803-1940 | NO | NO | Qualified | 
-| Gemeente Ede | Genealogy 1647-1913 | NO | NO | Qualified | 
 | Groene Hart Archieven | Historical maps | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | Medieval Illuminated Manuscripts | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
@@ -48,6 +46,8 @@ Disqualified
 | Gemeente Ede | Construction permits 1903-1942 | NO | NO | Disqualified | 
 | Gemeente Ede | Nuisance 1891-1948 | NO | NO | Disqualified | 
 | Gemeente Ede | Militia records | NO | NO | Disqualified | 
+| Gemeente Ede | Genealogy 1647-1913 | NO | NO | Diqualified | 
+| Gemeentearchief Tholen | Genealogy 1803-1940 | NO | NO | Disqualified | 
 | Het Nieuwe Instituut (Virtueel Plarform) | Research data | NO | NO | Disqualified | 
 | Koninklijke Bibliotheek | Early Dutch Books Online | NO | NO | Disqualified | 
 | Nationaal Archief | Indexes | NO | NO | Disqualified | 
