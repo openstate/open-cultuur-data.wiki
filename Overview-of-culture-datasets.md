@@ -17,7 +17,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
 | [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | NO | NO | Qualified | 
 | [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | Qualified | 
-| Koninklijke Bibliotheek | Medieval Illuminated Manuscripts | NO | NO | Qualified | 
+| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
 | Koninklijke Bibliotheek | Watermarks | NO | NO | Qualified | 
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief--foto's) | Photos | YES | YES | Justin | 
