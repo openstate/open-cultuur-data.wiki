@@ -15,7 +15,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Centraal Museum] (https://github.com/openstate/open-cultuur-data/wiki/Centraal-Museum---Modecollectie) | Fashion collection | REV| NO | Bennokr | 
 | [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | NO | NO | Qualified | 
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
-| Fries Museum | Fashion collection | NO | NO | Qualified | 
+| [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | NO | NO | Qualified | 
 | Gemeentearchief Tholen | Genealogy 1803-1940 | NO | NO | Qualified | 
 | Gemeente Ede | Genealogy 1647-1913 | NO | NO | Qualified | 
 | Groene Hart Archieven | Historical maps | NO | NO | Qualified | 
