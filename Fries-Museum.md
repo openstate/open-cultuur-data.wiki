@@ -26,3 +26,9 @@ http://fries-museum.delving.org/services/image?id=http://collectie.friesmuseum.n
 |Reproduction.identifier_URL|Verwijzing naar afbeelding|
 |Production.date.startProduction.date.end|Begindatum vervaardiging (jjjj-mm-dd)Einddatum vervaardiging (jjjj-mm-dd)|
 |Acquisition.methodAcquisition.dateLabel.text|Hoe het museum het object heeft verkregen (bv ‘bruikleen’)Wanneer het museum het object heeft gekregenPubliekstekst (alleen bij merklappen ingevuld)|
+
+## Licentie
+Alle objectbeschrijvingen (metadata) worden onder CC0 beschikbaar gesteld en de afbeeldingen (content) zijn Publiek Domein. Het museum stelt het op prijs om genoemd te worden als bron van informatie. De juiste bronvermelding daarbij is: Fries Museum, Leeuwarden. Graag vernemen we welke toepassingen er met de data zijn ontwikkeld via: w.helmus@friesmuseum.nl
+
+## Contact
+Contactpersoon: Wilbert Helmus, e-mail w.helmus@friesmuseum.nl, telefoon 06-50499553
