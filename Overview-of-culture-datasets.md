@@ -22,7 +22,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | Qualified | 
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief--foto's) | Photos | YES | YES | Justin | 
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Scans-of-archives) | Scans of archives | YES | YES | Qualified | 
-| Nationaal Archief | Historical maps | YES | YES | Qualified | 
+| [Nationaal Archief] (https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Historical-maps) | Historical maps | YES | YES | Qualified | 
 | [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Open-Beelden) | Historical video’s | YES | YES | Justin | 
 | Ned. Instituut voor Beeld en Geluid | Sounds of the Netherlands | NO | NO | Qualified |
 | Open Archieven | Genealogical data | REV | NO | Justin | 
