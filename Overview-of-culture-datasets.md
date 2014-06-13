@@ -17,9 +17,9 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
 | [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | NO | NO | Qualified | 
 | [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | Qualified | 
-| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | NO | NO | Qualified | 
+| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | REV | NO | Qualified | 
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek-%E2%80%93-States-General-of-the-Netherlands-(1814-1995)) | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
-| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | NO | NO | Qualified | 
+| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | Qualified | 
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief--foto's) | Photos | YES | YES | Justin | 
 | Nationaal Archief | Scans of archives | NO | NO | Qualified | 
 | Nationaal Archief | Historical maps | NO | NO | Qualified | 
@@ -29,7 +29,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Regionaal Archief Nijmegen | Photos of the KNBLO march | NO | NO | Qualified | 
 | Regionaal Archief Nijmegen | Portraits of Allied military | NO | NO | Qualified | 
 | Regionaal Archief Nijmegen | Historical posters | NO | NO | Qualified | 
-| Rijksdienst voor het Cultureel Erfgoed | Image bank | NO | NO | Qualified | 
+| Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Qualified | 
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
 | Tropenmuseum | Collection database | NO | NO | Qualified |
 | Universiteitsbibliotheek Utrecht | Historical maps | NO | NO | Qualified
