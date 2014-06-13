@@ -3,7 +3,7 @@ Welcome to the open-cultuur-data wiki!
 
 This wiki contains:
 - [datasets](https://github.com/openstate/open-cultuur-data/wiki/Overview-of-culture-datasets)   An overview of datasets that are available, available in the codebase and perhaps available in the API
-- Roadmaps
+- [Roadmaps](https://github.com/openstate/open-cultuur-data/wiki/Roadmaps)
 
 It does't contain:
 - General Readme - an overview of stuff
