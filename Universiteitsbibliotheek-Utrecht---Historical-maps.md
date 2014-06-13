@@ -12,11 +12,11 @@ De volgende bibliografische metadata worden via OAI-PMH  als simple Dublin Core 
 
 |veld | beschrijving|
 | ------------- |:-------------:|
-|dc:identifier | Dit veld bevat een verwijzing naar de†human startpage†waar het object direct opgehaald kan worden.|
+|dc:identifier | Dit veld bevat een verwijzing naar de human startpage waar het object direct opgehaald kan worden.|
 |dc:title | De titel van het object.|
-|dc:creator | De vervaardiger(s) van het object. Persoonsnamen zijn als ëachternaam, voornaamí opgenomen.|
+|dc:creator | De vervaardiger(s) van het object. Persoonsnamen zijn als achternaam, voornaam opgenomen.|
 |dc:contributor | Instantie die het object gedigitaliseerd heeft of heeft (laten) digitaliseren.|
-|dc:subject | Gecontroleerde trefwoorden die de domeinen waarvoor de objecten van belang zijn beschrijven. De gehanteerde trefwoordenlijst kan†hier†gevonden worden.|
+|dc:subject | Gecontroleerde trefwoorden die de domeinen waarvoor de objecten van belang zijn beschrijven. De gehanteerde trefwoordenlijst kan hier gevonden worden.|
 |dc:description | Een†beschrijvende tekst van het object.|
 |dc:date | De datering van het object.|
 |dc:type | Documenttype waarmee het object wordt omschreven.|
@@ -43,7 +43,7 @@ Overige metadata die per object nog opgehaald kan worden, (bv. http://objects.li
 | |  | origWidth | yes | Imagemagick breedte in pixls|
 | |  | origHeight | yes | Imagemagick hoogte in pixls|
 | |  | imgLocation | yes | Pad naar image met extensie|
-| | †additional->bitstream | assetstore | Yes | Absolute pad naar assetstore zonder trailing slashOptionele container voor additionele bitstreams die niet tot de object sequence† behoren*NaamMimetype|
+| | additional->bitstream | assetstore | Yes | Absolute pad naar assetstore zonder trailing slashOptionele container voor additionele bitstreams die niet tot de object sequence† behoren*NaamMimetype|
 | |  |  |  | Absolute path to assetstore without trailing slash|
 | |  |  |  | Path to bitstream without extensions|
 | |  | bitstream_name | Yes | |
@@ -55,5 +55,4 @@ Overige metadata die per object nog opgehaald kan worden, (bv. http://objects.li
 Alle objectbeschrijvingen (metadata) worden onder CC0 beschikbaar gesteld en de afbeeldingen (content) zijn Publiek Domein.
 
 ## Contact
-
 Voor meer informatie kan contact opgenomen worden met Martin Slabbertje (m.slabbertje@uu.nl, 030-2533614 of Marco van Egmond (m.vanegmond@uu.nl, 030-2535156).
