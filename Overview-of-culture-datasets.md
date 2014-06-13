@@ -28,7 +28,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Open Archieven | Genealogical data | REV | NO | Justin | 
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Photos-of-the-KNBLO-march) | Photos of the KNBLO march | NO | NO | Qualified | 
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Portraits-of-Allied-military) | Portraits of Allied military | NO | NO | Qualified | 
-| Regionaal Archief Nijmegen | Historical posters | NO | NO | Qualified | 
+| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | NO | NO | Qualified | 
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Qualified | 
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
 | Tropenmuseum | Collection database | NO | NO | Qualified |
