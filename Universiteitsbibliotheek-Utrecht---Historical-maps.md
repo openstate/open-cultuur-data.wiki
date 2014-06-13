@@ -30,12 +30,9 @@ Overige metadata die per object nog opgehaald kan worden, (bv. http://objects.li
 | ------------- |:-------------:| -----:|-----:|-----:|
 |book |  |  |  | |
 | | bookData | source_alephid | *yes | Catalogus ID|
-| |  | relation_ispartofalephid* ÈÈn van beide moet aanwezig zijnsource_location† | *yesno† | Catalogus IDVindplaats van het fysieke object†|
-| |  |  |  | |
+| |  | relation_ispartofalephid* één van beide moet aanwezig zijnsource_location | *yesno | Catalogus IDVindplaats van het fysieke object|
 | |  |  |  | Signatuur van het fysieke object|
-| |  |  |  | |
 | |  | source_signature | no | |
-| |  |  |  | |
 | |  | identifier_digitization | yes | Workflow ID|
 | |  | type_content | yes | Documenttype (=dc:type)|
 | |  | total_scans | yes | Totaal aantal scans|
@@ -46,25 +43,13 @@ Overige metadata die per object nog opgehaald kan worden, (bv. http://objects.li
 | |  | origWidth | yes | Imagemagick breedte in pixls|
 | |  | origHeight | yes | Imagemagick hoogte in pixls|
 | |  | imgLocation | yes | Pad naar image met extensie|
-| | †additional->bitstream | assetstore† | Yes† | Absolute pad naar assetstore zonder trailing slashOptionele container voor additionele bitstreams die niet tot de object sequence† behoren*NaamMimetype|
-| |  |  |  | |
+| | †additional->bitstream | assetstore | Yes | Absolute pad naar assetstore zonder trailing slashOptionele container voor additionele bitstreams die niet tot de object sequence† behoren*NaamMimetype|
 | |  |  |  | Absolute path to assetstore without trailing slash|
-| |  |  |  | |
 | |  |  |  | Path to bitstream without extensions|
-| |  |  |  | |
-| |  |  |  | |
-| |  |  |  | |
 | |  | bitstream_name | Yes | |
-| |  |  |  | |
 | |  | bitstream_mimetype | Yes | |
-| |  |  |  | |
 | |  | assetstore | Yes | |
-| |  |  |  | |
-| |  |  |  | |
-| |  |  |  | |
 | |  | imgLocation | Yes | |
-| |  |  |  | |
-| |  |  |  | |
 
 ## Licentie
 Alle objectbeschrijvingen (metadata) worden onder CC0 beschikbaar gesteld en de afbeeldingen (content) zijn Publiek Domein.
