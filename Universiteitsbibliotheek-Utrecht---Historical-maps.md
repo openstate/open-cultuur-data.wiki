@@ -1,6 +1,6 @@
 Digitale representatie van een collectie gedrukte kaarten van de provincies Holland en Utrecht uit de 16de tot en met de 19de eeuw. In totaal 111 kaarten van Holland en 12 kaarten van Utrecht.
 
-# Data
+## Data
 De dataset van 123 objecten is via OAI-PMH te harvesten. Het gaat hierbij om een subset van de Set http://dspace.library.uu.nl/oai/request?verb=ListRecords&metadataPrefix=oai_dc&set=col_1874_213366 namelijk de records  1874/20395 t/m 1874/20503 en 1874/20543 t/m 1874/20556. De specifieke OAI-Identifiers en OAI-PMH requests van de 123 objecten zijn te vinden in deze lijst. Alle rechten op de overige objecten in deze set zijn de voorbehouden. Zij mogen niet zonder toestemming van Universiteitsbibliotheek Utrecht worden gebruikt.
 
 Om bij de Bitstreams/Images te komen, moet de handle uit het OAI-PMH request gehaald worden (bv. de OAI-identifier) waarna met bv. http://objects.library.uu.nl/reader/index.php?obj=1874-20395&mode=1 de plek naar de Bitstream gevonden kan worden (in <imgLocation>). Dan kan de URL opgebouwd worden die het plaatje ( JPG-format, grootte variërend tussen 0,5 – 1 MB) ophaalt van de imageserver bv. http://objects.library.uu.nl/reader/img.php?obj=1874-20395&mode=1&img=/83/02/20/83022044923267117588354220098573988813.jpg
