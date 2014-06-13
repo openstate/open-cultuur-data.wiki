@@ -27,7 +27,7 @@ De volgende bibliografische metadata worden via OAI-PMH  als simple Dublin Core 
 Overige metadata die per object nog opgehaald kan worden, (bv. http://objects.library.uu.nl/reader/index.php?obj=1874-20395&mode=1) zijn:
 
 | |  | Metadataveld | Verplicht | Beschrijving|
-| ------------- |:-------------:|:-------------:|:-------------:|
+| ------------- |:-------------:| -----:|-----:|-----:|
 |book |  |  |  | |
 | | bookData | source_alephid | *yes | Catalogus ID|
 | |  | relation_ispartofalephid* ÈÈn van beide moet aanwezig zijnsource_location† | *yesno† | Catalogus IDVindplaats van het fysieke object†|
