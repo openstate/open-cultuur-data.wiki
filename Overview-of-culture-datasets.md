@@ -32,7 +32,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Qualified | 
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
 | Tropenmuseum | Collection database | NO | NO | Qualified |
-| Universiteitsbibliotheek Utrecht | Historical maps | NO | NO | Qualified
+| Universiteitsbibliotheek Utrecht | Historical maps | YES | YES | Qualified
 | Visserijmuseum Zoutkamp | Maritime collection database | NO | NO | Qualified | 
 
 Disqualified
