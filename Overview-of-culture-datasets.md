@@ -21,7 +21,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek-%E2%80%93-States-General-of-the-Netherlands-(1814-1995)) | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | Qualified | 
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief--foto's) | Photos | YES | YES | Justin | 
-| Nationaal Archief | Scans of archives | NO | NO | Qualified | 
+| [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Scans-of-archives) | Scans of archives | NO | NO | Qualified | 
 | Nationaal Archief | Historical maps | NO | NO | Qualified | 
 | [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Open-Beelden) | Historical video’s | YES | YES | Justin | 
 | Ned. Instituut voor Beeld en Geluid | Sounds of the Netherlands | NO | NO | Qualified |
