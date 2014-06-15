@@ -1,3 +1,16 @@
+**Suggested mapping for implementation**
+
+|Combined index field|Source field(s)|Comment|
+| ------------- |:-------------:| -----------:|
+|title|title||	
+|description|Niet aanwezig?|Volgens datablog is dit veld er wel, maar ik zie het niet terug.|
+|date|Niet aanwezig?|Dit is er wel, maar zie het niet terug. Voorbeeld: zie http://www.maritiemdigitaal.nl/index.cfm?event=search.getdetail&id=136000002|
+|authors|creator||	
+|media_urls|image||	
+|meta.rights|Niet aanwezig?|Metadata = CC0, afbeeldingen = CC BY-SA. Let op: deze voorwaarden zijn alleen van toepassing op de gegevens van het Visserijmuseum Zoutkamp. Voor de gegevens van de andere musea in Maritiem Digitaal geldt, dat ze nog niet als Open Data beschikbaar zijn.|
+|meta.original_object_id|priref||	
+|meta.original_object_urls|Parsen nodig|http://www.maritiemdigitaal.nl/index.cfm?event=search.getdetail&id=<PRIREF>|
+
 Metadata en lage resolutie afbeeldingen van 562 voorwerpen uit de collectie van het Visserijmuseum Zoutkamp. 
 
 ## Data
