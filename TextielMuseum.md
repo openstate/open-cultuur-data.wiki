@@ -32,22 +32,22 @@ Of the object descriptions, the following fields are available:
 | \<creator\> | Names of the creators |
 | \<creator.role\> | Role of the creator, for example designer, executor |
 | \<production.place\> | Place of production |
-<description>	Description of the object
-<production.date.start>	Start date of the production, yyyy-mm-dd
-<production.date.end>	End date of the production, yyyy-mm-dd
-<production.date.notes>	Details date, ca (circa), before, after
-<technique>	Techniques, for example woven, knitted
-<material>	Materials, for example wool, cotton
-<reproduction.identifier_url>	Reference to the image
-<reproduction.reference>	Photo number
-<reproduction.creator>	Photographer
-<dimension.part>	Dimension of the part
-<dimension.type>	Kind of dimension, for example height, width, depth
-<dimension.value>	Value of the dimension, for example 25.0
-<dimension.unit>	Unit of the dimension, for example cm
-<acquisition.method>	Method of acquisition, for example purchase
-<acquisition.date>	Date of the acquisition, yyyy-mm-dd
-<copyright>	Copyright
+| \<description\> | Description of the object |
+| \<production.date.start\> | Start date of the production, yyyy-mm-dd | 
+| \<production.date.end\> | End date of the production, yyyy-mm-dd |
+| \<production.date.notes\> | Details date, ca (circa), before, after |
+| \<technique\> | Techniques, for example woven, knitted |
+| \<material\> | Materials, for example wool, cotton |
+| \<reproduction.identifier_url\> | Reference to the image |
+| \<reproduction.reference\> | Photo number |
+| \<reproduction.creator\> | Photographer |
+| \<dimension.part\> | Dimension of the part |
+| \<dimension.type\> | Kind of dimension, for example height, width, depth |
+| \<dimension.value\> | Value of the dimension, for example 25.0 |
+| \<dimension.unit\> | Unit of the dimension, for example cm |
+| \<acquisition.method\> | Method of acquisition, for example purchase |
+| \<acquisition.date\> | Date of the acquisition, yyyy-mm-dd |
+| \<copyright\> | Copyright |
 
 ## Reuse conditions
 
