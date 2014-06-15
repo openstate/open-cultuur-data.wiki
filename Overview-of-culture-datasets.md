@@ -13,7 +13,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Arts Holland](https://github.com/openstate/open-cultuur-data/wiki/Arts-Holland) | Touristic info Uitburo | REV | NO | Dutchcoders |
 | [Archief Eemland] (https://github.com/openstate/open-cultuur-data/wiki/Archief-Eemland) | Historical maps and design drawings | Rev | NO | Kevin |
 | [Centraal Museum] (https://github.com/openstate/open-cultuur-data/wiki/Centraal-Museum---Modecollectie) | Fashion collection | REV | NO | Bennokr | 
-| [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | REV | NO | Qualified | 
+| [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | REV | NO | Coret | 
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
 | [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | YES | NO | Bennokr | 
 | [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | Qualified | 
