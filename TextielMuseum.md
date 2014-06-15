@@ -24,7 +24,7 @@ http://images.textielmuseum.nl:85/wwwopac.ashx?command=getcontent&server=images&
 
 Of the object descriptions, the following fields are available:
 
-| <institution.name> |:Name museum – TextielMuseum:|
+| \<institution.name\> | Name museum – TextielMuseum |
 | ------------- |:-------------:|
 | ------------- |:-------------:|
 | ------------- |:-------------:|
