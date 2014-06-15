@@ -24,7 +24,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Scans-of-archives) | Scans of archives | YES | YES | Qualified | 
 | [Nationaal Archief] (https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Historical-maps) | Historical maps | YES | YES | Qualified | 
 | [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Open-Beelden) | Historical video’s | YES | YES | Justin | 
-| [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Ned.-Instituut-voor-Beeld-en-Geluid) | Sounds of the Netherlands | NO | NO | Qualified |
+| [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Ned.-Instituut-voor-Beeld-en-Geluid) | Sounds of the Netherlands | NO | NO | Jaap |
 | Open Archieven | Genealogical data | REV | NO | Justin | 
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Photos-of-the-KNBLO-march) | Photos of the KNBLO march | NO | NO | Qualified | 
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Portraits-of-Allied-military) | Portraits of Allied military | NO | NO | Qualified | 
