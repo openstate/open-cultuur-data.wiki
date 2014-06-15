@@ -2,6 +2,8 @@
 
 The dataset of the [Amsterdam Museum](http://www.amsterdammuseum.nl/open-data) consists of metadata and images from the collection of the city of Amsterdam.
 
+This dataset is already in the master branch and production API. For more information and the implemented Mapping: http://docs.opencultuurdata.nl/user/datasets.html
+
 The dataset is available in three different ways: with the Adlib API that produces XML data via the OAI/PMH protocol and as Linked Open Dataset.
 See below for details of the various accesses.
 
