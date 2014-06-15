@@ -1,6 +1,7 @@
 # Suggested mapping for implementation
-|Combined index field|Source field(s)|Comments|
+|Combined index field|Source field(s)|Comment|
 | ------------- |:-------------:| -----------:|
+|test|test|test|
 
 Een selectie van 2000(meta data en digitale beelden) kaarten, stadsplannen, plattegronden, overzichtkaarten en ontwerptekeningen van de periode 1553-ca. tot 1985 is gedigitaliseerd en opengesteld.
 
