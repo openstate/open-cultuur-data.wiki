@@ -1,8 +1,10 @@
 # Nationaal Archief photos
 
-The Nationaal Archief manages a photo collection of some 14 million copies. Approximately 1.1 million of these are digitized and [available online](http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken). For photos copyright is often a complication. However, the National Archives is copyright owner of a significant portion of these images, which makes it possible to make these available as open data.
-
+The Nationaal Archief manages a photo collection of some 14 million copies. Approximately 1.1 million of these are digitized and [available online](http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken). 
 The majority of open data images is available under CC-BY-SA license, but here and there also some older material is present which is available in the Public Domain.
+
+This dataset is already in the master branch and production API. For more information and the implemented Mapping: http://docs.opencultuurdata.nl/user/datasets.html
+
 
 The material can be accessed via the OpenSearch API from the Nationaal Archief.
 
