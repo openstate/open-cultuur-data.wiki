@@ -1,3 +1,16 @@
+**Suggested mapping for implementation**
+
+|Combined index field|Source field(s)|Comment|
+| ------------- |:-------------:| -----------:|
+|title|title||
+|description|description||
+|date|release_year|OF release_month, release_day, release_year, OF created_at|
+|authors|user||
+|media_urls|id|Geen URL voor de digitale objecten beschikbaar, maar een ID voor SoundCloud (URN). Als alternatief zou de SoundCloud API kunnen worden gebruikt|
+|meta.rights|license||
+|meta.original_object_id|id||
+|meta.original_object_urls|permalink_url||
+
 Op Het Geluid van Nederland is een constant groeiende set van (momenteel) ruim 2.000 geluiden en bijbehorende metadata beschikbaar (inclusief geolocatie). In het project worden de Eigen Opnames uit het unieke historische geluidenarchief van het Nederlands Instituut voor Beeld en Geluid als uitgangspunt genomen. Deze collectie geeft inzicht in het veranderende geluidsbeeld van Nederland. Deze collectie bestaat uit zo’n 10.000 geluidsopnames uit de jaren ‘50 tot de jaren ’90: van het vogelhuis in Artis en het originele stoomcarrousel van de Efteling tot het geluid van de landing van een Cessna Citation in 1977. Uit de collectie van Beeld en Geluid wordt in dit project een selectie van 2.000 geluiden beschikbaar gemaakt.
 
 Het doel van Het Geluid van Nederland is niet alleen om deze collectie vol ‘verdwenen geluiden’ voor een breed publiek online toegankelijk te maken, maar vooral ook om deze vervolgens aan te vullen. Dit gebeurt met de hulp van actieve gemeenschappen van geluidenjagers en -spotters en andere geïnteresseerden die hun bijdrage willen leveren. Hierdoor groeit de dataset constant met persoonlijke (historische) geluidsarchieven en recente geluiden uit het hele land. Alle geluiden, oud en nieuw, worden samengebracht in een kaartapplicatie op de website, via een speciale groep op SoundCloud.
