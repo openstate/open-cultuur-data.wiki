@@ -2,7 +2,9 @@
 
 |Combined index field|Source field(s)|Comment|
 | ------------- |:-------------:| -----------:|
-|test|test|test|
+|title|N/A||
+|description|opensearch.mapping.ko_beschrijving|Descripton of the object|
+|date|opensearch.mapping.ko_inhoudsdatering|This is a date related to the content of the work, so not date created or issued|
 
 Een selectie van 2000(meta data en digitale beelden) kaarten, stadsplannen, plattegronden, overzichtkaarten en ontwerptekeningen van de periode 1553-ca. tot 1985 is gedigitaliseerd en opengesteld.
 
