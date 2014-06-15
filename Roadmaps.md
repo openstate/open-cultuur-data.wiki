@@ -7,11 +7,11 @@ A variety of roadmaps. Add yours! Or add your wishes ;-/
 Above items need to be pushed as milestones at https://github.com/openstate/open-cultuur-data/issues/milestones
 
 Other suggestions:
-1.  Random records
-1.  Overview of collections with record count (i.e. ES search with "" facet on dataset)
-1.  Popular records based on Logging data in ES
-1.  Dashboard info based on logging data in ES
-1.  Thumbnails for easier search applications. Both fullscreen (1000x1000) aswel as lowres thumbs.
+1. Random records
+1. Overview of collections with record count (i.e. ES search with "" facet on dataset)
+1. Popular records based on Logging data in ES
+1. Dashboard info based on logging data in ES
+1. Thumbnails for easier search applications. Both fullscreen (1000x1000) aswel as lowres thumbs.
 
 
 
