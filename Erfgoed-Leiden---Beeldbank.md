@@ -1,5 +1,12 @@
 De set bestaat momenteel  een kleine 80.000 records.
 
+**Suggested mapping for implementation**
+
+|Combined index field|Source field(s)|Comment|
+| ------------- |:-------------:| -----------:|
+|title|title|Dit veld stond niet in het datablog. VERDER GELDT VOOR ALLE VELDEN: Als ik kijk naar de OpenSearch resultaten (e.g. http://www.archiefleiden.nl/api/opensearch/?searchTerms=Raedtwijck) moeten we de DC velden uit het datablog aanhouden (http://www.opencultuurdata.nl/wiki/regionaal-archief-leiden-beeldbank/) + meer! Datablog laten herschrijven?|
+
+
 ## Data
 Opensearch API: http://www.archiefleiden.nl/api/opensearch/description-document
 
