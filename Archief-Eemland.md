@@ -1,5 +1,5 @@
 # Suggested mapping for implementation
-Combined index field	Source field(s)	Comment mappers
+Combined index field|	Source field(s)|	Comment mappers|
 title		N/A
 description	opensearch.mapping.ko_beschrijving	Descripton of the object
 date	opensearch.mapping.ko_inhoudsdatering	This is a date related to the content of the work, so not date created or issued
@@ -7,7 +7,7 @@ authors	opensearch.mapping.ko_vervaardiger	Creator
 media_urls	http://images.memorix.nl/gam/thumb/formaatxformaat/[INSERT ID].jpg.	To be constructed with uuid in permalink: http://www.archiefeemland.nl/collectie/kaarten-en-ontwerptekeningen/detail?id=01442b82-59a4-627e-800f-c63de74fc109
 meta.rights	DEFAULT	alles http://creativecommons.org/licenses/by-sa/3.0/nl/ (zie http://www.opencultuurdata.nl/wiki/archief-eemland-2/)
 meta.original_object_id		
-meta.original_object_urls		
+meta.original_object_urls				
 
 Een selectie van 2000(meta data en digitale beelden) kaarten, stadsplannen, plattegronden, overzichtkaarten en ontwerptekeningen van de periode 1553-ca. tot 1985 is gedigitaliseerd en opengesteld.
 
