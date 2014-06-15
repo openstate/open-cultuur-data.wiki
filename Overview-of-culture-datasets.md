@@ -15,7 +15,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Centraal Museum] (https://github.com/openstate/open-cultuur-data/wiki/Centraal-Museum---Modecollectie) | Fashion collection | REV| NO | Bennokr | 
 | [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | NO | NO | Qualified | 
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
-| [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | NO | NO | Qualified | 
+| [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | NO | NO | Bennokr | 
 | [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | Qualified | 
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | REV | NO | Qualified | 
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek-%E2%80%93-States-General-of-the-Netherlands-(1814-1995)) | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
