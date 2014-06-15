@@ -55,6 +55,8 @@ Of the object descriptions, the following fields are available:
 
 All object descriptions (metadata) in the Open Dataset are available under CC0 – Creative Commons Nederland (CC Zero). The images (content) are also available under CC0, also if they are still in copyright of the museum. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission of the TextielMuseum. The TextielMuseum appreciated it to be mentioned as source of the information. You can mention the source of information as: TextielMuseum, Tilburg.
 
+## Contact
+
 We would like to be kept updated about applications that are made with the API via collectie@textielmuseum.nl.
 
 For questions or comments you can mail to guus.boekhorst@textielmuseum.nl.
