@@ -1,4 +1,4 @@
-# Suggested mapping for implementation
+**Suggested mapping for implementation**
 |Combined index field|Source field(s)|Comment|
 | ------------- |:-------------:| -----------:|
 |test|test|test|
