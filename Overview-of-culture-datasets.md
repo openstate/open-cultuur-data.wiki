@@ -34,7 +34,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collection | NO | NO | Breyten | 
 | [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | Rev | NO | Qualified |
 | [Universiteitsbibliotheek Utrecht](https://github.com/openstate/open-cultuur-data/wiki/Universiteitsbibliotheek-Utrecht---Historical-maps) | Historical maps | YES | YES | Qualified
-| [Visserijmuseum Zoutkamp](https://github.com/openstate/open-cultuur-data/wiki/Visserijmuseum-Zoutkamp---Maritime-collection-database) | Maritime collection database | NO | NO | Qualified | 
+| [Visserijmuseum Zoutkamp](https://github.com/openstate/open-cultuur-data/wiki/Visserijmuseum-Zoutkamp---Maritime-collection-database) | Maritime collection database | NO | NO | Breyten| 
 
 Disqualified
 
