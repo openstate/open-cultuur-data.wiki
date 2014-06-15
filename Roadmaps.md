@@ -13,7 +13,7 @@ Other suggestions
 1. Overview of collections with record count (i.e. ES search with "" facet on dataset)
 1. Popular records based on Logging data in ES
 1. Dashboard info based on logging data in ES
-1. Thumbnails for easier search applications. Both fullscreen (1000x1000) aswel as lowres thumbs.
+1. Thumbnails for easier search applications. Both fullscreen (1000x1000) aswel as lowres thumbs, like mobile icons.
 
 
 
