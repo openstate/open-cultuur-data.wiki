@@ -19,7 +19,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | Qualified | 
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | REV | NO | Breyten| 
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek-%E2%80%93-States-General-of-the-Netherlands-(1814-1995)) | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
-| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | Qualified | 
+| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | Breyten| 
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief--foto's) | Photos | YES | YES | Justin | 
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Scans-of-archives) | Scans of archives | YES | YES | Qualified | 
 | [Nationaal Archief] (https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Historical-maps) | Historical maps | YES | YES | Qualified | 
