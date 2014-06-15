@@ -31,7 +31,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | NO | NO | Qualified | 
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Qualified | 
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
-| TextielMuseum | Collectie | NO | NO | Qualified | 
+| [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collectie | NO | NO | Qualified | 
 | [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | NO | NO | Qualified |
 | [Universiteitsbibliotheek Utrecht](https://github.com/openstate/open-cultuur-data/wiki/Universiteitsbibliotheek-Utrecht---Historical-maps) | Historical maps | YES | YES | Qualified
 | [Visserijmuseum Zoutkamp](https://github.com/openstate/open-cultuur-data/wiki/Visserijmuseum-Zoutkamp---Maritime-collection-database) | Maritime collection database | NO | NO | Qualified | 
