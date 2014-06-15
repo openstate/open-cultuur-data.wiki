@@ -23,7 +23,7 @@ and with the addition of width and height:
 http://images.textielmuseum.nl:85/wwwopac.ashx?command=getcontent&server=images&value=prof/00101-01.jpg&width=500&height=500
 
 Of the object descriptions, the following fields are available:
-
+| Test | Test|
 | \<institution.name\> | Name museum – TextielMuseum |
 | \<collection\> | Name of the subset of the collection |
 | \<object_number\> | The unique number of the object |
