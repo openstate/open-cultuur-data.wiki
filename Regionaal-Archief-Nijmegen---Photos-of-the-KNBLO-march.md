@@ -1,3 +1,16 @@
+**Suggested mapping for implementation**
+
+|Combined index field|Source field(s)|Comment|
+| ------------- |:-------------:| -----------:|
+|title||Niet aanwezig|
+|description|Beschrijving||
+|date|<Vroegst mogelijke datering> & <Laatst mogelijke datering>||
+|authors|<Auteur> & <Auteursrechthouder>|Auteur is de maker van de foto, de auteursrechthouder is degene die nu de rechten heeft over de foto|
+|media_urls|Url afbeelding|Wanneer aanwezig, anders is dit veld leeg|
+|meta.rights|Niet aanwezig.|Bij de beschrijvingen waar een link naar de fotois toegevoegd zijn de rechten vervallen in het Publieke Domein.| 
+|meta.original_object_id|Er is alleen een catalogusnummer: <Identificatie>||
+|meta.original_object_urls|Url detailpagina||
+
 De beschrijvingen van de meer dan 8.000 foto’s en iets meer dan 1.100 foto’s uit de collectie van de KNBLO van voor 1941. 
 
 ## Data
