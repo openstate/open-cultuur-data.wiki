@@ -29,11 +29,11 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Photos-of-the-KNBLO-march) | Photos of the KNBLO march | NO | NO | Qualified | 
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Portraits-of-Allied-military) | Portraits of Allied military | NO | NO | Qualified | 
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | NO | NO | Qualified | 
-| Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Qualified | 
+| Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Breyten | 
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
 | [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collection | NO | NO | Breyten | 
-| [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | Rev | NO | Qualified |
-| [Universiteitsbibliotheek Utrecht](https://github.com/openstate/open-cultuur-data/wiki/Universiteitsbibliotheek-Utrecht---Historical-maps) | Historical maps | YES | YES | Qualified
+| [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | Rev | NO | Breyten|
+| [Universiteitsbibliotheek Utrecht](https://github.com/openstate/open-cultuur-data/wiki/Universiteitsbibliotheek-Utrecht---Historical-maps) | Historical maps | YES | YES | Mick
 | [Visserijmuseum Zoutkamp](https://github.com/openstate/open-cultuur-data/wiki/Visserijmuseum-Zoutkamp---Maritime-collection-database) | Maritime collection database | NO | NO | Breyten| 
 
 Disqualified
