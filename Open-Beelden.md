@@ -1,4 +1,7 @@
-# Open Beelden API<br/>
+This dataset is already in the master branch and production API. For more information and the implemented Mapping: http://docs.opencultuurdata.nl/user/datasets.html
+
+
+# Open Beelden API
 <h3>Atom feeds</h3>
 <p>The media items published on <em>Open Images</em> are also offered through a range of Atom feeds. These <a href="http://en.wikipedia.org/wiki/Atom_%28standard%29">Atom</a> feeds can be used to display content of <em>Open Images</em> in external applications (like <a href="http://www.getmiro.com/">Miro</a>) or websites by using a number of search criteria (recent additions to the platform, recent additions of a specific user, material related to a certain media item, material related to a certain query, etc.).</p>
 <h3>OAI-PMH</h3>
