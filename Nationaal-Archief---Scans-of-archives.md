@@ -1,5 +1,8 @@
 C.a. 500 000 scans van archieven. 
 
+This dataset is already in the master branch and production API. For more information and the implemented Mapping: http://docs.opencultuurdata.nl/user/datasets.html
+
+
 ## Data
 API: http://www.gahetna.nl/beeldbank-api/opensearch
 
