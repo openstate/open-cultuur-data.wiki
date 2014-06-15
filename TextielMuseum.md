@@ -24,8 +24,8 @@ http://images.textielmuseum.nl:85/wwwopac.ashx?command=getcontent&server=images&
 
 Of the object descriptions, the following fields are available:
 
-
-| ------------- |:-------------:|
+| Field | Explanation |
+| ------------- |-------------:|
 | \<institution.name\> | Name museum – TextielMuseum |
 | \<collection\> | Name of the subset of the collection |
 | \<object_number\> | The unique number of the object |
