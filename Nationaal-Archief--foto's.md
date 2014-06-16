@@ -29,4 +29,4 @@ http://www.gahetna.nl/beeldbank-api/opensearch/?q=2.24.14.02&amp;q=bevrijding&am
 Because the material falls mostly under CC-BY-SA valt, it is necessary to attribute to the source and licensing information. The images of the Photo collection World War I belong to the Public Domain. Attribution to the source and licensing information is not necessary but will be very much appreciated. A correct source and licensing attribution contains at leas the following elements:
 
 ## Contact
-More information can be found on http://www.gahetna.nl/opendata">www.gahetna.nl/opendata</a> via <a href="https://twitter.com/timmietovenaar of via info@nationaalarchief.nl
+More information can be found on http://www.gahetna.nl/opendata www.gahetna.nl/opendata via https://twitter.com/timmietovenaar of via info@nationaalarchief.nl.
