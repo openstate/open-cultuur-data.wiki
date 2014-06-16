@@ -8,6 +8,7 @@ The objects can be requested via the OAI-PMH protocol at: http://www.rijksmuseum
 
 <strong> What information can you expect in our metadata? </strong><br/>
 We deliver the following fields per object:
+
 | Object | Description | 
 | ------------- |:-------------:|
 |Dc: identifier | Each object has an object number that we assign to an object. This property is essential to find. Objects back Example Item number:†SK-C-5†. Each object also has a second identifier, the name of the database that contains the metadata comes from and the record number. The combination of these two factors makes it unique and immutable identifier. Example:†COLLECT.5216|
