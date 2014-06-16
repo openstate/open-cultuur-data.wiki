@@ -9,25 +9,6 @@ This dataset is already in the master branch and production API. For more inform
 <h4>Available Elements</h4>
 <p>The <em>Open Images</em> OAI implementation uses two different metadata formats. This includes a required minimum data set of OAI-PMH records called 'oai_dc' (OAI Dublin Core). <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Dublin_core">Dublin Core</a> is a set of elements that can describe physical objects. oai_dc contains 15 elements specified by Dublin Core. The second, more comprehensive, set of metadata elements is a refinement of these core elements. 'oai_oi' (OAI Open Images) is a <em>Open Images</em> specific implementation consisting of a mixture of <a href="http://dublincore.org/documents/dcmi-terms/">DC Terms</a> and an XML interpretation of <a href="http://wiki.creativecommons.org/CC_REL">ccREL</a>.<br><br>We strongly recommend using the oai_oi metadata format when using this API, because it contains more detailed information about the files in <em>Open Images</em>. The oai_dc format is simpler and more easily interchangeable with others OAI implementations that are based on Dublin Core. <br><br>OAI-PMH is XML based. All requests to this API can be validated with corresponding XSDs. An XML Schema Document <a href="http://www.w3schools.com/schema/default.asp">XSD</a> describes what an XML file looks like, which elements are and are not allowed, what type they are and how often they occur.<br><br>These are the most important XSDs for <em>Open Images</em>:<br><br><a href="http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd</a><br>This XSD describes what a result of an OAI-PMH request looks like. The document allows you to check whether the request is properly answered.<br><br><a href="../feeds/oai/oai_oi.xsd">http://www.openbeelden.nl/feeds/oai/oai_oi.xsd</a><br>When you use the <em>Open Images</em> specific metadata format you can check whether each individual record is valid using this XSD.<br><br><a href="http://www.openarchives.org/OAI/2.0/oai_dc.xsd">http://www.openarchives.org/OAI/2.0/oai_dc.xsd</a><br>When you use the Dublin Core metadata minimum metadata format you can check the validity of each individual record with this XSD.<br><br>Please refer to <a href="../feeds/oai/?verb=ListMetadataFormats">http://www.openbeelden.nl/feeds/oai/?verb=ListMetadataFormats</a> for an OAI implementation of this information.<br><br>An implementation of Dublin Core elements is always an interpretation of Dublin Core’s guidelines. Below is a list of every field in both metadata formats with explanation and comments:</p>
 <h5>oai_dc</h5>
-|element | explanation|
-| ------------- |:-------------:| 
-|dc:title | Title of the item.|
-|dc:creator | The creator/producer of the item.|
-|dc:subject | Words that describe the item, usually from a closed vocabulary (thesaurus).|
-|dc:description | A textual description of the item.|
-|dc:publisher | The uploader of the item to†Open Images.|
-|dc:contributor | Persons/entities that have contributed to the creation of the item.|
-|dc:date | The original publication date of the item.|
-|dc:type | The media type of the item.|
-|dc:format | The various formats in which the item is available†OpenImages.|
-|dc:identifier | The catalog number of the item (if derived from an existing collection).|
-|dc:source | A reference to the original carrier/source of the items (if any).|
-|dc:language | The language the items themselves (not the description).|
-|dc:relation | A statement about the sources from which the item is a derivative (if any).|
-|dc:coverage | The geographic location(s) of the item.|
-|dc:rights | The license conditions under which the item has been made available.|
-
-<h5>oai_oi</h5>
 |elements | explanation | comments|
 | ------------- |:-------------:| -----:|
 |oi:title | Title of the item. | -|
@@ -36,20 +17,20 @@ This dataset is already in the master branch and production API. For more inform
 |oi:subject | Words that describe the item, usually from a closed vocabulary (thesaurus). | This includes person names of people that are present in the media item. These follow the same format as above. Multiple keywords are possible.|
 |oi:description | An introductory description of the item. | -|
 |oi:abstract | A detailed description of the item. | -|
-|oi:publisher | The uploader of the item to†Open Images. | For this field are two values are present, the user name and a URL to the profile of the user on†Open Images.|
+|oi:publisher | The uploader of the item to Open Images. | For this field are two values are present, the user name and a URL to the profile of the user on Open Images.|
 |oi:contributor | Persons/entities that have contributed to the creation of the item. | In the case of person names, the same format as mentioned above is used. Multiple values are possible.|
 |oi:date | The original publication date of the item. | By default, this is the moment of uploading toOpen Images, users can adjust this manually (if necessary).|
-|oi:type | The media type of the item. | Items on†Open Images†are of the types video, audio or still image and are indicated by: http://dublincore.org/documents/dcmi-type-vocabulary/|
+|oi:type | The media type of the item. | Items on Open Images are of the types video, audio or still image and are indicated by: http://dublincore.org/documents/dcmi-type-vocabulary/|
 |oi:extent | The length of the item. | The duration is indicated by: http://en.wikipedia.org/wiki/ISO_8601#Durations|
-|oi:medium | The various formats in which the item is available†OpenImages. | There are always multiple formats of an item present.|
+|oi:medium | The various formats in which the item is available OpenImages. | There are always multiple formats of an item present.|
 |oi:identifier | The catalog number of the item (if derived from an existing collection). | -|
 |oi:source | A reference to the original carrier/source of the items (if any). | -|
 |oi:language | The language the items themselves (not the description). | This value is indicated by the ISO 639-1 standard.|
 |oi:references | A statement about the sources from which the item is a derivative (if any). | -|
 |oi:spatial | The geographic location(s) of the item. | Usually this is a written place name. Multiple values are possible.|
 |oi:attributionName | The name of one or more makers, in the case of reuse this information needs to be mentioned for proper attribution. | In the case of person names, the same format as mentioned above is used. Multiple values are possible.|
-|oi:attributionURL | The location of the original item that, in the case of reuse of the item, should be referenced. | "The value of this field is expressed in the form of a URL that refers to the item on†Open Images.For example: ""http://www.openimages.eu/media/23173"""|
-|oi:license | The license conditions under which the item has been made available. | "All items on†Open Images†are available under a Creative Commons license or are in the public domain. The value of this field is expressed in the form of a URL. For example: ""http://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"""|
+|oi:attributionURL | The location of the original item that, in the case of reuse of the item, should be referenced. | "The value of this field is expressed in the form of a URL that refers to the item on Open Images.For example: ""http://www.openimages.eu/media/23173"""|
+|oi:license | The license conditions under which the item has been made available. | "All items on Open Images are available under a Creative Commons license or are in the public domain. The value of this field is expressed in the form of a URL. For example: ""http://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"""|
 
 <h4>Request Examples</h4>
 <h5>Resumption Tokens</h5>
