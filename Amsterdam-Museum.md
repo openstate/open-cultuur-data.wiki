@@ -28,31 +28,31 @@ In the collection database (AMcollect) the following fields are available:
 
 |field|description|
 | ------------- |:-------------:| 
-|<priref>|The priref is the recordnummer of the object and the unique identifier in the database|
-|<object_number>|Every object has a unique objectnumber|
-|<title>|The title of the object. An object can have multiple titles.|
-|<creator>|The maker(s) of the object.|
+|priref|The priref is the recordnummer of the object and the unique identifier in the database|
+|object_number|Every object has a unique objectnumber|
+|title|The title of the object. An object can have multiple titles.|
+|creator|The maker(s) of the object.|
 ||Person names are adopted like ëfirst name, last name'|
-|<production.date.start>|The start date of the manufacture.|
-|<production.date.end>|The end date of the manufacture. If this is the same as the start date, it involves an exact date.|
+|production.date.start|The start date of the manufacture.|
+|production.date.end|The end date of the manufacture. If this is the same as the start date, it involves an exact date.|
 |||
-|<object_name>|Keyword that describes the type of object|
-|<object_category>|The sub-collection of which the object is part of.|
-|<description>|Description of the object.|
-|<content.motif.general>|Keywords with which the image is being described.|
-|<content.subject>||
-|<content.person.name>|Name of the depicted person|
-|<association.subject>|Keyword with which the context of the object is being described|
-|<association.person.name>|Name of a person who is connected to the object|
-|<material>|Keyword with which the material is indicated|
-|<technique>|Keywords with which the technique is indicated|
-|<dimension>|Information about the dimensions of the object|
-|<related_object.reference>|A link to the objectnumber of a different object within the dataset|
-|<acquisition.date>|The date of the acquisition of the object|
-|<acquisition.method>|The way the object has ended up in the collection.|
-|<AHMteksten>|Texts about the object. These can be multiple texts, in Dutch as well as English.|
-|<documentation>|Information of the publication in which the object is mentioned. The title of the publication is a link tot the library database (AMlibrary).|
-|<reproduction>|Link to the image of the object.|
+|object_name|Keyword that describes the type of object|
+|object_category|The sub-collection of which the object is part of.|
+|description|Description of the object.|
+|content.motif.general|Keywords with which the image is being described.|
+|content.subject||
+|content.person.name|Name of the depicted person|
+|association.subject|Keyword with which the context of the object is being described|
+|association.person.name|Name of a person who is connected to the object|
+|material|Keyword with which the material is indicated|
+|technique|Keywords with which the technique is indicated|
+|dimension|Information about the dimensions of the object|
+|related_object.reference|A link to the objectnumber of a different object within the dataset|
+|acquisition.date|The date of the acquisition of the object|
+|acquisition.method|The way the object has ended up in the collection.|
+|AHMteksten|Texts about the object. These can be multiple texts, in Dutch as well as English.|
+|documentation|Information of the publication in which the object is mentioned. The title of the publication is a link tot the library database (AMlibrary).|
+|reproduction|Link to the image of the object.|
 ||http://ahm.adlibsoft.com/ahmimages/|
 ||replace '..\..\dat\collectie\images\' in the object records with the above (and replace the slashes)|
 
