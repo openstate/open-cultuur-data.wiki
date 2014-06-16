@@ -7,34 +7,26 @@ This dataset is already in the master branch and production API. For more inform
 
 The material can be accessed via the OpenSearch API from the Nationaal Archief.
 
-The photos that are available as open data come from three photo archives. <a href="http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/q/zoekterm/public%20domain/f/Serie_Collectie/Fotocollectie%20Eerste%20Wereldoorlog">The photo collection First World War</a>, the<a href="http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/sortering/Inhoudsdatering_asc/q/zoekterm/cc-by-sa/f/Serie_Collectie/Fotocollectie%20Van%20de%20Poll"> Photo collection Van de Poll</a> and the <a href="http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/q/zoekterm/cc-by-sa/f/Serie_Collectie/Fotocollectie%20Anefo">Photo collection Anefo</a>.
+The photos that are available as open data come from three photo archives. [The photo collection First World War(http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/q/zoekterm/public%20domain/f/Serie_Collectie/Fotocollectie%20Eerste%20Wereldoorlog), the [Photo collection Van de Poll] 
+(http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/sortering/Inhoudsdatering_asc/q/zoekterm/cc-by-sa/f/Serie_Collectie/Fotocollectie%20Van%20de%20Poll)  and the [Photo collection Anefo](http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/q/zoekterm/cc-by-sa/f/Serie_Collectie/Fotocollectie%20Anefo)
 
 The total of photo archives that contain open data material can be found in the following overview:
-<ul>
-	<li>See <a href="https://www.gahetna.nl/sites/default/files/bijlagen/fotos_beschikbaar_onder_een_creative_commons_verklaring_of_licentie_0.pdf">the overview of photos that are available under an open license or public domain dedication</a> (PDF, 84KB)</li>
-</ul>
-The scans that are available with an open data license can be requested via an URL of the Open Search API. The <a href="http://www.gahetna.nl/beeldbank-api/opensearch/description-document">description document of the API</a> indicates which fields can be searched.
+
+See [the overview of photos that are available under an open license or public domain dedication](https://www.gahetna.nl/sites/default/files/bijlagen/fotos_beschikbaar_onder_een_creative_commons_verklaring_of_licentie_0.pdf)(PDF, 84KB)
+
+The scans that are available with an open data license can be requested via an URL of the Open Search API. The [description document of the API](href="http://www.gahetna.nl/beeldbank-api/opensearch/description-document) indicates which fields can be searched.
 
 When you take the photos of Willem van de Poll (archive inventory 2.24.14.02) as an example, the URL looks like this.
-<ul>
-	<li><a href="http://www.gahetna.nl/beeldbank-api/opensearch/?q=2.24.14.02&amp;count=100&amp;startIndex=1">http://www.gahetna.nl/beeldbank-api/opensearch/?q=2.24.14.02&amp;count=100&amp;startIndex=1</a></li>
-</ul>
-The API gives 100 records at a maximum back per request (<em><strong>&amp;count=100</strong></em>) and starts with showing on page 1 (<em><strong>&amp;startIndex=1</strong></em>). When there are more than 100 records (<em><strong>&lt;opensearch:totalResults&gt;</strong></em>) more records can be added until the final result is reached. In the case of photos a record is an ingredient number (bestanddeelnummer). A record can in very exceptional cases contain more scans of photos. The metadata in XML offers a detailed description of the photo itself.
+http://www.gahetna.nl/beeldbank-api/opensearch/?q=2.24.14.02&amp;count=100&amp;startIndex=1
 
-But the API can also be requested on other search entries from the metadata of the image description. Photos of <a href="http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/q/zoekterm/cc-by-sa%20bevrijding/q/nummer_toegang/2.24.14.02">Willem van de Poll (2.24.14.02) with the word bevrijding</a> in the description the following information is collected:
-<ul>
-	<li><a href="http://www.gahetna.nl/beeldbank-api/opensearch/?q=2.24.14.02&amp;q=bevrijding&amp;count=100&amp;startIndex=1">http://www.gahetna.nl/beeldbank-api/opensearch/?q=2.24.14.02&amp;q=bevrijding&amp;count=100&amp;startIndex=1</a></li>
-</ul>
-<span style="text-decoration: underline"><strong>Source and licensing information</strong></span>
+The API gives 100 records at a maximum back per &amprequest count=100 and starts with showing on page 1 &amp;startIndex=1. When there are more than 100 records (&lt;opensearch:totalResults&gt;) more records can be added until the final result is reached. In the case of photos a record is an ingredient number (bestanddeelnummer). A record can in very exceptional cases contain more scans of photos. The metadata in XML offers a detailed description of the photo itself.
 
+But the API can also be requested on other search entries from the metadata of the image description. Photos of [Willem van de Poll (2.24.14.02) with the word bevrijding](http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/q/zoekterm/cc-by-sa%20bevrijding/q/nummer_toegang/2.24.14.02) in the description the following information is collected:
+
+http://www.gahetna.nl/beeldbank-api/opensearch/?q=2.24.14.02&amp;q=bevrijding&amp;count=100&amp;startIndex=1
+
+## License
 Because the material falls mostly under CC-BY-SA valt, it is necessary to attribute to the source and licensing information. The images of the Photo collection World War I belong to the Public Domain. Attribution to the source and licensing information is not necessary but will be very much appreciated. A correct source and licensing attribution contains at leas the following elements:
-<table>
-<tbody>
-<tr>
-<td><em>Nationaal Archief, Den Haag, [archive name], [period], access number [xx.xx.xx], ingredient number [xxx], license CC-BY-SA </em></td>
-</tr>
-</tbody>
-</table>
-<span style="text-decoration: underline"><strong>Information</strong></span>
 
-More information can be found on <a href="http://www.gahetna.nl/opendata">www.gahetna.nl/opendata</a> via <a href="https://twitter.com/timmietovenaar">@timmietovenaar </a>of via <a href="mailto:info@nationaalarchief.nl">info@nationaalarchief.nl</a>
+## Contact
+More information can be found on http://www.gahetna.nl/opendata">www.gahetna.nl/opendata</a> via <a href="https://twitter.com/timmietovenaar of via info@nationaalarchief.nl
