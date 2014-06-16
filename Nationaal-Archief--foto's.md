@@ -1,51 +1,11 @@
 # Nationaal Archief photos
 
-The Nationaal Archief manages a photo collection of some 14 million copies. Approximately 1.1 million of these are digitized and [available online](http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken). 
-The majority of open data images is available under CC-BY-SA license, but here and there also some older material is present which is available in the Public Domain.
+The Nationaal Archief manages a photo collection of some 14 million copies. Approximately 1.1 million of these are digitized and [available online](http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken). 250 000 photo's in XML and JPEG 1280 pixels (long side), 72 DPI.
 
 This dataset is already in the master branch and production API. For more information and the implemented Mapping: http://docs.opencultuurdata.nl/user/datasets.html
 
 
 The material can be accessed via the OpenSearch API from the Nationaal Archief.
-
-<span style="text-decoration: underline"><strong>Characteristics</strong></span>
-
-The characteristics of this dataset are the following:
-<table>
-<thead>
-<tr>
-<th scope="col">Collection information</th>
-<th scope="col">Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td> Collection part</td>
-<td>Photos</td>
-</tr>
-<tr>
-<td> Amount</td>
-<td>Around 250.000</td>
-</tr>
-<tr>
-<td> Percentage Open Data</td>
-<td>25% (on a total of 1.1 million digitised photos)</td>
-</tr>
-<tr>
-<td> License</td>
-<td><a href="http://creativecommons.org/licenses/by-sa/3.0/deed.nl">CC-BY-SA</a> en <a href="http://creativecommons.org/publicdomain/mark/1.0/">Public Domain</a></td>
-</tr>
-<tr>
-<td> Technique</td>
-<td>Open Search Api</td>
-</tr>
-<tr>
-<td> Format</td>
-<td>XML and JPEG 1280 pixels (long side), 72 DPI</td>
-</tr>
-</tbody>
-</table>
-<span style="text-decoration: underline"><strong>Scans and API</strong></span>
 
 The photos that are available as open data come from three photo archives. <a href="http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/q/zoekterm/public%20domain/f/Serie_Collectie/Fotocollectie%20Eerste%20Wereldoorlog">The photo collection First World War</a>, the<a href="http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/sortering/Inhoudsdatering_asc/q/zoekterm/cc-by-sa/f/Serie_Collectie/Fotocollectie%20Van%20de%20Poll"> Photo collection Van de Poll</a> and the <a href="http://www.gahetna.nl/collectie/afbeeldingen/fotocollectie/zoeken/q/zoekterm/cc-by-sa/f/Serie_Collectie/Fotocollectie%20Anefo">Photo collection Anefo</a>.
 
