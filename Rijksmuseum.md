@@ -8,68 +8,27 @@ The objects can be requested via the OAI-PMH protocol at: http://www.rijksmuseum
 
 <strong> What information can you expect in our metadata? </strong><br/>
 We deliver the following fields per object:
-<table width="100%" border="1" cellspacing="0" cellpadding="0">
-<tbody>
-<tr>
-<td valign="top" width="121"> Dc: identifier </td>
-<td valign="top"> Each object has an object number that we assign to an object. This property is essential to find. Objects back Example Item number: <em> SK-C-5 </em>. Each object also has a second identifier, the name of the database that contains the metadata comes from and the record number. The combination of these two factors makes it unique and immutable identifier. Example: <em> COLLECT.5216 </em> </td>.
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: language </td>
-<td valign="top"> All our property descriptions are in Dutch. The default value for this field is "English". </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: publisher </td>
-<td valign="top"> The Rijksmuseum is the publisher of this resource. The value of this field is Rijksmuseum, Amsterdam. </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: Rights </td>
-<td valign="top"> The metadata is made available under CC0. The material is in the public domain. </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: date </td>
-<td valign="top"> dating from the source. We date our resources with a start and end date. If both dates are equal, then it is a precise date. As in the case of the Night Watch:. 1642 - 1642 If we were able to determine the exact date set then vary the start and end date. There are also sources that could not be dated. In that case. Missing field dc: date </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: description </td>
-<td valign="top"> description of the object. </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: format </td>
-<td valign="top"> The format fields are the dimensions, materials and techniques of an object captured. In the first fields are the dimensions for the entire object or an element in complex objects (such as a closet or interior) a long list of measurement data can be delivered. Most of the paintings have only a height and breedte.Materiaal and technology are as follows: <dc:format> material: paper </ dc: format> <dc:format> material: body-color </ dc: format> <dc:format> Technique: Engraving (printing process) </ dc: format> <dc:format> Technique: etching </ dc: format> <dc:format> technique: white body </ dc: format> <dc:format> technique: brush in blue </ dc: format> </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: creator </td>
-<td valign="top"> This field shall specify the creators have which roles contributed to the object. The role of the manufacturer is a leader. After the double point, the name of the manufacturer follows. This can be a person but also zijn.Voorbeelden a factory:
-<div> <dc:creator> printmaker: Coornhert, Dirck Volckerts </ dc: creator> </div>
-<div> <dc:creator> to design: Heemskerck, Maarten van </ dc: creator> </div>
-<div> <dc:creator> publisher: Cock, Hieronymus </ dc: creator> </ div> </td>
-</tr>
-<tr>
-<td valign="top" width="121"> dc: title </td>
-<td valign="top"> Objects can be known by different titles. With the tag dc: title, all titles offered. The first title, the current title. The other titles are former titles or series titles. The status of the title is in parentheses after the title vermeld.De current title of the Night Watch: Officers and other gunmen of district II in Amsterdam under the leadership of Captain Frans Banninck Cocq and Lieutenant Willem van Ruytenburch, known as the Night Watch. In the past, this painting was described as follows: The corporal shelf of Captain Frans Banninck Cocq and Lieutenant Willem van Ruytenburch, known as the "Night Watch" </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: type </td>
-<td valign="top"> object. Type This field is provided hierarchically.
-<div> In the example below you have to deal with a history print ', belonging to the type of objects' print' </div>
-<div> <dc:type> print </ dc: type> </div>
-<div> <dc:type> history print </ dc: type> </div> </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: subject </td>
-<td valign="top"> In this field we lay people, places and subjects adopt on the artwork are shown. At this moment we have mostly historical figures and places registered </td>
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: Coverage </td>
-<td valign="top"> This field is the place of production and the period of production down. The period of production is always defined by quarter of a century: first quarter 16th century, second quarter 16th century, third quarter 16th century, fourth quarter 16th century </td>.
-</tr>
-<tr>
-<td valign="top" width="121"> Dc: contributor </td>
-<td valign="top"> In this field, we have established who (or what organization) has contributed to the acquisition of an object. This is our credit line that we thank our donors and lenders for their contribution. </td>
-</tr>
-</tbody>
-</table>
+| Object | Description | 
+| ------------- |:-------------:|
+|Dc: identifier | Each object has an object number that we assign to an object. This property is essential to find. Objects back Example Item number:†SK-C-5†. Each object also has a second identifier, the name of the database that contains the metadata comes from and the record number. The combination of these two factors makes it unique and immutable identifier. Example:†COLLECT.5216|
+|Dc: language | "All our property descriptions are in Dutch. The default value for this field is ""English""."|
+|Dc: publisher | The Rijksmuseum is the publisher of this resource. The value of this field is Rijksmuseum, Amsterdam.|
+|Dc: Rights | The metadata is made available under CC0. The material is in the public domain.|
+|Dc: date | dating from the source. We date our resources with a start and end date. If both dates are equal, then it is a precise date. As in the case of the Night Watch:. 1642 - 1642 If we were able to determine the exact date set then vary the start and end date. There are also sources that could not be dated. In that case. Missing field dc: date|
+|Dc: description | description of the object.|
+|Dc: format | The format fields are the dimensions, materials and techniques of an object captured. In the first fields are the dimensions for the entire object or an element in complex objects (such as a closet or interior) a long list of measurement data can be delivered. Most of the paintings have only a height and breedte.Materiaal and technology are as follows: material: paper dc: format> material: body-color dc: format> Technique: Engraving (printing process) dc: format> Technique: etching dc: format> technique: white body dc: format> technique: brush in blue dc: format>|
+|Dc: creator | This field shall specify the creators have which roles contributed to the object. The role of the manufacturer is a leader. After the double point, the name of the manufacturer follows. This can be a person but also zijn.Voorbeelden a factory:|
+| | printmaker: Coornhert, Dirck Volckerts dc: creator>|
+| | to design: Heemskerck, Maarten van dc: creator>|
+| | publisher: Cock, Hieronymus dc: creator> div>|
+|dc: title | "Objects can be known by different titles. With the tag dc: title, all titles offered. The first title, the current title. The other titles are former titles or series titles. The status of the title is in parentheses after the title vermeld.De current title of the Night Watch: Officers and other gunmen of district II in Amsterdam under the leadership of Captain Frans Banninck Cocq and Lieutenant Willem van Ruytenburch, known as the Night Watch. In the past, this painting was described as follows: The corporal shelf of Captain Frans Banninck Cocq and Lieutenant Willem van Ruytenburch, known as the ""Night Watch"""|
+|Dc: type | object. Type This field is provided hierarchically.|
+| | In the example below you have to deal with a history print ', belonging to the type of objects' print'|
+| | print dc: type>|
+| | history print dc: type>|
+|Dc: subject | In this field we lay people, places and subjects adopt on the artwork are shown. At this moment we have mostly historical figures and places registered|
+|Dc: Coverage | This field is the place of production and the period of production down. The period of production is always defined by quarter of a century: first quarter 16th century, second quarter 16th century, third quarter 16th century, fourth quarter 16th century|
+|Dc: contributor | In this field, we have established who (or what organization) has contributed to the acquisition of an object. This is our credit line that we thank our donors and lenders for their contribution.|
 
 <strong> Images </strong><br/>
 The footage of the Rijksmuseum is available in JPEG format. The images are saved at 300 dpi. The files are (on average) 2 to 5 MB in size. The images are recorded and monitored colorfast. You can download images, but we recommend you (if possible) to create. Referring to the material on our web server There is always best and most current material available. For publications and other printed forms uses the Rijksmuseum other quality standards and file formats. If you want to use our images for such applications please contact photoservice@rijksmuseum.nl.
