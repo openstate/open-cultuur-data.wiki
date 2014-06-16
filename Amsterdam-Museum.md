@@ -65,7 +65,35 @@ http://ahm.adlibsoft.com/oaix/oai.ashx?verb=ListRecords&metaDataPrefix=oai_dc
 
 The following information is available according to Dublin Core:
 
-<table class="MsoNormalTable" width="630" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td valign="top" width="210"><p><span><strong>field</strong></span></p></td><td valign="top" width="420"><p><span><strong>description</strong></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:identifier</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Every object has a unique object number. Besides, every record has a separate record number.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:title</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Title of the object. An object can have multiple titles.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:creator</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>The maker(s) of the object. Person names are recorded as ‘last name, first name’.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:subject</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Keywords that describe the image and/or the context of the object.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:description</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>A<span>&nbsp; </span>description of the object.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:date</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>The dating of the object. </span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:type</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Keyword with which the type of object is described.</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:format</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>The information with regard to the dimensions of the object</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:language</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Except for some texts, all our metadata is in Dutch. Dutch is standard here.</span><span></span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:rights</span><span></span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Creditline</span></p></td></tr><tr><td valign="top" width="210"><p class="MsoNormal"><span>dc:publisher</span></p></td><td valign="top" width="420"><p class="MsoNormal"><span>Amsterdam Museum</span></p></td></tr></tbody></table>
+|field | description|
+| ------------- |:-------------:| 
+|dc:identifier | Every object has a unique object number. Besides, every record has a separate record number.|
+|dc:title | Title of the object. An object can have multiple titles.|
+|dc:creator | The maker(s) of the object. Person names are recorded as ëlast name, first nameí.|
+|dc:subject | Keywords that describe the image and/or the context of the object.|
+|dc:description | A††description of the object.|
+|dc:date | The dating of the object.|
+|dc:type | Keyword with which the type of object is described.|
+|dc:format | The information with regard to the dimensions of the object|
+|dc:language | Except for some texts, all our metadata is in Dutch. Dutch is standard here.|
+|dc:rights | Creditline|
+|dc:publisher | Amsterdam Museum|
+|content.motif.general | Keywords with which the image is being described.|
+|content.subject | |
+|content.person.name | Name of the depicted person|
+|association.subject | Keyword with which the context of the object is being described|
+|association.person.name | Name of a person who is connected to the object|
+|material | Keyword with which the material is indicated|
+|technique | Keywords with which the technique is indicated|
+|dimension | Information about the dimensions of the object|
+|related_object.reference | A link to the objectnumber of a different object within the dataset|
+|acquisition.date | The date of the acquisition of the object|
+|acquisition.method | The way the object has ended up in the collection.|
+|AHMteksten | Texts about the object. These can be multiple texts, in Dutch as well as English.|
+|documentation | Information of the publication in which the object is mentioned. The title of the publication is a link tot the library database (AMlibrary).|
+|reproduction | Link to the image of the object.|
+| | http://ahm.adlibsoft.com/ahmimages/|
+| | replace '..\..\dat\collectie\images\' in the object records with the above (and replace the slashes)|
 
 **Linked Open Data**
 
