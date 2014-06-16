@@ -5,7 +5,7 @@ De dataset van het NUB met zo’n 100.000 culturele evenementen in 45 genres op 
 * http://api.artsholland.com/sparql
 * via de uitbase proxy http://dev.artsholland.com/documentation/uitbase-proxy (werkt niet langer).
 
-# Licentie
+## Licentie
 De NUB data is onder CC0 licentie te gebruiken, en de NBTC data onder een CC-BY-ND licentie.
 
-# Contact
+## Contact
