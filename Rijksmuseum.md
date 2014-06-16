@@ -37,16 +37,15 @@ The footage of the Rijksmuseum is available in JPEG format. The images are saved
 <strong> Examples for use </strong><br/>
 Our Open Data set is rich in content, subject and form so there are many opportunities to develop new applications: we have objects of Novaya Zemlya, works of art from the Golden Age, hundreds of artworks Rembrandt and as many as four paintings by Vermeer! Our collections are from historical (VOC Peace of Munster, The Republic, slavery), from Geographical (Walking tours through Amsterdam and other cities, map data) or from materials (ceramics, glass, silverware) reuse. However, our objects may also be used in a completely different way. You can picture elements sampling, mixing images, analyzes and perform statistical analysis on images or descriptions. We like to be surprised by new applications of our collection. For us, a successful app like this to join our purpose and our core values.
 
-<strong> Licence and conditions </strong><br/>
+## Licence and conditions
 The objects in the Open Data Set of the National Museum are free of copyright: they belong to the public domain. The Rijksmuseum provides images free, with a public domain - mark available for reuse. This means that the material should remain. Available for re-use by third parties in the public domain All Rijksmuseum data is made available under a Creative Commons Netherlands 0 (zero CC) license.
 
 Anyone can download the Open data collection of the Rijksmuseum and reuse your own wishes and needs. However, the Rijksmuseum ask developers to adhere to the following agreements:
-<ul>
-<li> use of metadata and image as much as possible done in the spirit of the manufacturer and is in line with his/her intentions; </li>
-<li> develop any offensive or obscene messages; </li>
-<li> with our API developed applications and applications to notify us <a title="mailto:api@rijksmuseum.nl" href="mailto:api@rijksmuseum.nl"> api@rijksmuseum.nl </a>. We will provide interesting and relevant applications mentioned on our website. </li>
-<li> are regular updates instead of the collection of information. We therefore request to update the application. Periodically or Web application </li>
-</ul>
 
-<strong> Contact us, tell us! </strong><br/>
-If you have any questions or comments about our dataset: please contact us. You can get all your questions related to our dataset and imagery mail to <a href="mailto:collectieinfo@rijksmuseum.nl"> api@rijksmuseum.nl </a>.
+* use of metadata and image as much as possible done in the spirit of the manufacturer and is in line with his/her intentions; 
+* develop any offensive or obscene messages;
+* with our API developed applications and applications to notify us api@rijksmuseum.nl. We will provide interesting and relevant applications mentioned on our website. 
+* are regular updates instead of the collection of information. We therefore request to update the application. Periodically or Web application
+
+## Contact us, tell us!
+If you have any questions or comments about our dataset: please contact us. You can get all your questions related to our dataset and imagery mail to collectieinfo@rijksmuseum.nl. 
