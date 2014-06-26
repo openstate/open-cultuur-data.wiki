@@ -14,6 +14,8 @@ Other suggestions
 1. Popular records based on Logging data in ES
 1. Dashboard info based on logging data in ES
 1. Thumbnails for easier search applications. Both fullscreen (1000x1000) aswel as lowres thumbs, like mobile icons.
+1. Filesize of the images
+1. Color classification algorithm to find olieverf , auqarel, or scanned documents, handwriten documents
 
 
 
