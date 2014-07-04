@@ -1,5 +1,3 @@
-[caption id="attachment_4767" align="alignnone" width="512"]<a href="http://www.opencultuurdata.nl/wp-content/uploads/2014/05/GA32261.jpg"><img class="size-full wp-image-4767" alt="GA32261" src="http://www.opencultuurdata.nl/wp-content/uploads/2014/05/GA32261.jpg" width="512" height="508" /></a> Bron: Gemeentearchief Ede, archief 131 “Collectie A.B. Wigman, 1916-1972”, identificatienummer van de afbeelding GA32261 gelicenseerd onder <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC-BY-SA</a>.[/caption]
-
 Het <a href="https://www.ede.nl/gemeente/gemeentearchief/">Gemeentearchief Ede</a> start met het publiceren van diverse fotocollecties als Open Data. Deze collectie is de eerste stap van het Gemeentearchief om diverse collecties met afbeeldingen beschikbaar te stellen in open formaat.  Per juli 2014 zijn de afbeeldingen met de flora en fauna en het landschap van de Hoge Veluwe van de Collectie A.B. Wigman uit het periode 1912 tot en met 1954 beschikbaar als open data.
 
 <strong>Collectie A.B. Wigman</strong>
