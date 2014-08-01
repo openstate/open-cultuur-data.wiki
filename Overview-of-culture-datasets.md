@@ -33,6 +33,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | NO | NO | Qualified |
 | [Regionaal Archief Nijmegen] (https://github.com/openstate/open-cultuur-data/wiki/Regional-Archief-Nijmegen-Van-der-Grinten-collectie) |Architecture photos| NO|NO| Qualified | 
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Breyten | 
+| [Rijksdienst voor het Cultureel Erfgoed] (https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | Qualified |
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
 | [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collection | NO | NO | Breyten | 
 | [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | Rev | NO | Breyten|
