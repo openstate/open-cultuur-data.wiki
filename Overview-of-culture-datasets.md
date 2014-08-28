@@ -35,6 +35,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Breyten | 
 | [Rijksdienst voor het Cultureel Erfgoed] (https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | Qualified |
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
+| [Museum Rotterdam] (https://github.com/openstate/open-cultuur-data/wiki/Museum-Rotterdam) | Collection | NO | NO | Qualified |
 | [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collection | NO | NO | Breyten | 
 | [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | Rev | NO | Breyten|
 | [Universiteitsbibliotheek Utrecht](https://github.com/openstate/open-cultuur-data/wiki/Universiteitsbibliotheek-Utrecht---Historical-maps) | Historical maps | YES | YES | Mick
