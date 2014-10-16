@@ -16,7 +16,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | REV | NO | Coret | 
 | Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
 | [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | YES | NO | Bennokr | 
-| [Gemeentearchief Schouwen-Duiveland] (https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Schouwen-Duiveland) | Genealogical data | NO | NO Qualified |
+| [Gemeentearchief Schouwen-Duiveland] (https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Schouwen-Duiveland) | Genealogical data | NO | NO | Qualified |
 | [Gemeentearchief Zaanstad] (https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Zaanstad) | Works of Peter de Rijcke | NO | NO | Qualified
 | [Gemeente Ede] (https://github.com/openstate/open-cultuur-data/wiki/Gemeente-Ede) | Fotocollectie A.B. Wigman| NO | NO | Qualified|
 | [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | Qualified | 
