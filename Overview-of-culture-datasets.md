@@ -10,7 +10,7 @@ Available mapping information for each dataset is found here: https://docs.googl
 If you plan on working on a specific dataset, submit an issue mentioning yourself and the label 'data'.
 
 | Institution | Dataset | Master | API | Status | Source-ID | 
-| ----------- |:-------:| ------:|----:| ------:| ------------:|
+| ----------- |:-------:| ------:|----:| ------:| :------------|
 | [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Collection database | YES | YES | DONE | amsterdammuseum |
 | [Arts Holland](https://github.com/openstate/open-cultuur-data/wiki/Arts-Holland) | Touristic info Uitburo | REV | NO | [PULL #13](https://github.com/openstate/open-cultuur-data/pull/13) |
 | [Archief Eemland](https://github.com/openstate/open-cultuur-data/wiki/Archief-Eemland) | Historical maps and design drawings | REV | NO | [PULL #13?](https://github.com/openstate/open-cultuur-data/pull/13) |
