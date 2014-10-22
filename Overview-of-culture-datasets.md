@@ -37,7 +37,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regional-Archief-Nijmegen-Van-der-Grinten-collectie) |Architecture photos| NO|NO| | 
 | [Regionaal Archief Tilburg](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Tilburg) | Genealogy | NO | NO |
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | [PULL #39](https://github.com/openstate/open-cultuur-data/pull/39) | 
-| [Rijksdienst voor het Cultureel Erfgoed](https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | Qualified |
+| [Rijksdienst voor het Cultureel Erfgoed](https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | |
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | DONE | rijksmuseum |
 | [Museum Rotterdam](https://github.com/openstate/open-cultuur-data/wiki/Museum-Rotterdam) | Collection | NO | NO | |
 | [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collection | YES | YES | DONE | textielmuseum |
