@@ -2,50 +2,52 @@ This is an alphabetical overview of all datasets on culture data considered rele
 
 * **Master**: Code is merged into master branch
 * **API**: Data is exposed through production API on api.opencultuurdata.nl
+* **Status**: Current status or current relevant pull request/issue.
+* **Source-ID**: Backend [sources.json](https://github.com/openstate/open-cultuur-data/blob/master/ocd_backend/sources.json) id  for this dataset.
 
 Available mapping information for each dataset is found here: https://docs.google.com/spreadsheets/d/1Wu2nGtOrzdQQ4xFT3YU955qzCKj43Do-_0qBbecchO0/edit#gid=0.
 
 If you plan on working on a specific dataset, submit an issue mentioning yourself and the label 'data'.
 
-| Institution | Dataset | Master | API | Accountable | 
-| ------------- |:-------------:| -----:|-----:| -----:|
-| [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Collection database | YES | YES | Breyten |
-| [Arts Holland](https://github.com/openstate/open-cultuur-data/wiki/Arts-Holland) | Touristic info Uitburo | REV | NO | Dutchcoders |
-| [Archief Eemland] (https://github.com/openstate/open-cultuur-data/wiki/Archief-Eemland) | Historical maps and design drawings | Rev | NO | Kevin |
-| [Centraal Museum] (https://github.com/openstate/open-cultuur-data/wiki/Centraal-Museum---Modecollectie) | Fashion collection | REV | NO | Bennokr | 
-| [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | REV | NO | Coret | 
-| Erfgoed Leiden | Genealogical data | NO | NO | Qualified | 
-| [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | YES | NO | Bennokr | 
-| [Gemeentearchief Schouwen-Duiveland] (https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Schouwen-Duiveland) | Genealogical data | NO | NO | Qualified |
-| [Gemeentearchief Zaanstad] (https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Zaanstad) | Works of Peter de Rijcke | NO | NO | Qualified
-| [Gemeente Ede] (https://github.com/openstate/open-cultuur-data/wiki/Gemeente-Ede) | Fotocollectie A.B. Wigman| NO | NO | Qualified|
-| [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | Qualified | 
-| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | REV | NO | Breyten| 
-| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek-%E2%80%93-States-General-of-the-Netherlands-(1814-1995)) | States General of the Netherlands (1814-1995) | NO | NO | Qualified | 
-| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | Breyten| 
-| [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief--foto's) | Photos | YES | YES | Justin | 
-| [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Scans-of-archives) | Scans of archives | YES | YES | Qualified | 
-| [Nationaal Archief] (https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Historical-maps) | Historical maps | YES | YES | Qualified | 
-| [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Open-Beelden) | Historical video’s | YES | YES | Justin | 
-| [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Ned.-Instituut-voor-Beeld-en-Geluid) | Sounds of the Netherlands | NO | NO | Jaap |
-| Open Archieven | Genealogical data | REV | NO | Justin | 
-| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Photos-of-the-KNBLO-march) | Photos of the KNBLO march | NO | NO | Qualified | 
-| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Portraits-of-Allied-military) | Portraits of Allied military | NO | NO | Qualified | 
-| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | NO | NO | Qualified |
-| [Regionaal Archief Nijmegen] (https://github.com/openstate/open-cultuur-data/wiki/Regional-Archief-Nijmegen-Van-der-Grinten-collectie) |Architecture photos| NO|NO| Qualified | 
-| [Regionaal Archief Tilburg] (https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Tilburg) | Genealogy | NO | NO | Qualified
-| Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | Breyten | 
-| [Rijksdienst voor het Cultureel Erfgoed] (https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | Qualified |
-| [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | Justin |
-| [Museum Rotterdam] (https://github.com/openstate/open-cultuur-data/wiki/Museum-Rotterdam) | Collection | NO | NO | Qualified |
-| [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collection | NO | NO | Breyten | 
-| [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | Rev | NO | Breyten|
-| [Universiteitsbibliotheek Utrecht](https://github.com/openstate/open-cultuur-data/wiki/Universiteitsbibliotheek-Utrecht---Historical-maps) | Historical maps | YES | YES | Mick
-| [Visserijmuseum Zoutkamp](https://github.com/openstate/open-cultuur-data/wiki/Visserijmuseum-Zoutkamp---Maritime-collection-database) | Maritime collection database | NO | NO | Breyten| 
+| Institution | Dataset | Master | API | Status | Source-ID | 
+| ----------- |:-------:| ------:|----:| ------:| ------------:|
+| [Amsterdam Museum](https://github.com/openstate/open-cultuur-data/wiki/Amsterdam-Museum) | Collection database | YES | YES | DONE | amsterdammuseum |
+| [Arts Holland](https://github.com/openstate/open-cultuur-data/wiki/Arts-Holland) | Touristic info Uitburo | REV | NO | [PULL #13](https://github.com/openstate/open-cultuur-data/pull/13) |
+| [Archief Eemland](https://github.com/openstate/open-cultuur-data/wiki/Archief-Eemland) | Historical maps and design drawings | REV | NO | [PULL #13?](https://github.com/openstate/open-cultuur-data/pull/13) |
+| [Centraal Museum](https://github.com/openstate/open-cultuur-data/wiki/Centraal-Museum---Modecollectie) | Fashion collection | YES | YES | DONE | centraal_museum_utrecht | 
+| [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | YES | NO | | erfgoed_leiden_beeldbank |
+| Erfgoed Leiden | Genealogical data | NO | NO | | |
+| [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | YES | YES | DONE | fries_museum |
+| [Gemeentearchief Schouwen-Duiveland](https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Schouwen-Duiveland) | Genealogical data | NO | NO | |
+| [Gemeentearchief Zaanstad](https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Zaanstad) | Works of Peter de Rijcke | NO | NO |
+| [Gemeente Ede](https://github.com/openstate/open-cultuur-data/wiki/Gemeente-Ede) | Fotocollectie A.B. Wigman| NO | NO ||
+| [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | | 
+| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | YES | YES | DONE | kb_byvanckb
+| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek-%E2%80%93-States-General-of-the-Netherlands-(1814-1995)) | States General of the Netherlands (1814-1995) | REV  | NO | [PULL #44](https://github.com/openstate/open-cultuur-data/pull/44) | 
+| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | [PULL #38](https://github.com/openstate/open-cultuur-data/pull/38) | 
+| [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief--foto's) | Photos | YES | YES | DONE | nationaal_archief_beeldbank |
+| [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Scans-of-archives) | Scans of archives | YES | YES | [ISSUE #49](https://github.com/openstate/open-cultuur-data/issues/49) | nationaal_archief_beeldbank |
+| [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Historical-maps) | Historical maps | YES | YES | DONE | nationaal_archief_beeldbank |
+| [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Open-Beelden) | Historical video’s | YES | YES | DONE | openbeelden |
+| [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Ned.-Instituut-voor-Beeld-en-Geluid) | Sounds of the Netherlands | NO | NO |  | |
+| Open Archieven | Genealogical data | YES | NEVER | DONE | openarchieven |
+| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Photos-of-the-KNBLO-march) | Photos of the KNBLO march | NO | NO | | 
+| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Portraits-of-Allied-military) | Portraits of Allied military | NO | NO | | 
+| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | NO | NO | |
+| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regional-Archief-Nijmegen-Van-der-Grinten-collectie) |Architecture photos| NO|NO| | 
+| [Regionaal Archief Tilburg](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Tilburg) | Genealogy | NO | NO |
+| Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | [PULL #39](https://github.com/openstate/open-cultuur-data/pull/39) | 
+| [Rijksdienst voor het Cultureel Erfgoed](https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | Qualified |
+| [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | DONE | rijksmuseum |
+| [Museum Rotterdam](https://github.com/openstate/open-cultuur-data/wiki/Museum-Rotterdam) | Collection | NO | NO | |
+| [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collection | YES | YES | DONE | textielmuseum |
+| [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | YES | YES | DONE | tropenmuseum |
+| [Universiteitsbibliotheek Utrecht](https://github.com/openstate/open-cultuur-data/wiki/Universiteitsbibliotheek-Utrecht---Historical-maps) | Historical maps | YES | YES | [ISSUE #57](https://github.com/openstate/open-cultuur-data/issues/57) | uukaarten |
+| [Visserijmuseum Zoutkamp](https://github.com/openstate/open-cultuur-data/wiki/Visserijmuseum-Zoutkamp---Maritime-collection-database) | Maritime collection database | YES | YES | DONE | zoutkamp | 
 
 Disqualified
 
-| Institution | Dataset | Master | API | Accountable | 
+| Institution | Dataset | Master | API | Status | 
 | ------------- |:-------------:| -----:|-----:| -----:|
 | Amsterdam Museum | Fashion collection (subset) | NO | NO | Disqualified | 
 | Erfgoed Leiden | WWII Image bank (subset) | NO | NO | Disqualified | 
