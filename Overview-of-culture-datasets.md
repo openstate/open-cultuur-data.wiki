@@ -39,7 +39,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | [PULL #39](https://github.com/openstate/open-cultuur-data/pull/39) | 
 | [Rijksdienst voor het Cultureel Erfgoed](https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | |
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | DONE | rijksmuseum |
-| [Museum Rotterdam](https://github.com/openstate/open-cultuur-data/wiki/Museum-Rotterdam) | Collection | NO | NO | |
+| [Museum Rotterdam](https://github.com/openstate/open-cultuur-data/wiki/Museum-Rotterdam) | Collection | YES | NO | [ISSUE #63](https://github.com/openstate/open-cultuur-data/issues/63) | museum_rotterdam |
 | [TextielMuseum](https://github.com/openstate/open-cultuur-data/wiki/TextielMuseum) | Collection | YES | YES | DONE | textielmuseum |
 | [Tropenmuseum](https://github.com/openstate/open-cultuur-data/wiki/Tropenmuseum---Collection-database) | Collection database | YES | YES | DONE | tropenmuseum |
 | [Universiteitsbibliotheek Utrecht](https://github.com/openstate/open-cultuur-data/wiki/Universiteitsbibliotheek-Utrecht---Historical-maps) | Historical maps | YES | YES | [ISSUE #57](https://github.com/openstate/open-cultuur-data/issues/57) | uukaarten |
