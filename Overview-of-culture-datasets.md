@@ -19,7 +19,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | Erfgoed Leiden | Genealogical data | NO | NO | | |
 | [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | YES | YES | DONE | fries_museum |
 | [Gemeentearchief Schouwen-Duiveland](https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Schouwen-Duiveland) | Genealogical data | NO | NO | |
-| [Gemeentearchief Zaanstad](https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Zaanstad) | Works of Peter de Rijcke | NO | NO |
+| [Gemeentearchief Zaanstad](https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Zaanstad) | Works of Peter de Rijcke | REV | NO | [#69](https://github.com/openstate/open-cultuur-data/pull/69) | zaanstad |
 | [Gemeente Ede](https://github.com/openstate/open-cultuur-data/wiki/Gemeente-Ede) | Fotocollectie A.B. Wigman| NO | NO ||
 | [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | | 
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | YES | YES | DONE | kb_byvanckb
