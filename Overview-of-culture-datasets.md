@@ -24,7 +24,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Groene Hart Archieven](https://github.com/openstate/open-cultuur-data/wiki/Groene-Hart-Archieven---Historische-Kaarten) | Historical maps | NO | NO | BROKEN | 
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Medieval-Illuminated-Manuscripts) | Medieval Illuminated Manuscripts | YES | YES | DONE | kb_byvanckb
 | [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek-%E2%80%93-States-General-of-the-Netherlands-(1814-1995)) | States General of the Netherlands (1814-1995) | REV  | NO | [PULL #44](https://github.com/openstate/open-cultuur-data/pull/44) | 
-| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | [PULL #38](https://github.com/openstate/open-cultuur-data/pull/38) | 
+| [Koninklijke Bibliotheek](https://github.com/openstate/open-cultuur-data/wiki/Koninklijke-Bibliotheek---Watermarks) | Watermarks | REV | NO | [PULL #82](https://github.com/openstate/open-cultuur-data/pull/82) | 
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief--foto's) | Photos | YES | YES | DONE | nationaal_archief_beeldbank |
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Scans-of-archives) | Scans of archives | YES | YES | [ISSUE #49](https://github.com/openstate/open-cultuur-data/issues/49) | nationaal_archief_beeldbank |
 | [Nationaal Archief](https://github.com/openstate/open-cultuur-data/wiki/Nationaal-Archief---Historical-maps) | Historical maps | YES | YES | DONE | nationaal_archief_beeldbank |
