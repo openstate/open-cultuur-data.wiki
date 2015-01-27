@@ -16,7 +16,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Archief Eemland](https://github.com/openstate/open-cultuur-data/wiki/Archief-Eemland) | Historical maps and design drawings | REV | NO | [PULL #13?](https://github.com/openstate/open-cultuur-data/pull/13) |
 | [Centraal Museum](https://github.com/openstate/open-cultuur-data/wiki/Centraal-Museum---Modecollectie) | Fashion collection | YES | YES | DONE | centraal_museum_utrecht | 
 | [Erfgoed Leiden](https://github.com/openstate/open-cultuur-data/wiki/Erfgoed-Leiden---Beeldbank) | Image bank | YES | NO | | erfgoed_leiden_beeldbank |
-| Erfgoed Leiden | Genealogical data | NO | NO | | |
+| Erfgoed Leiden | Genealogical data | YES | NO | | in openarchieven |
 | [Fries Museum](https://github.com/openstate/open-cultuur-data/wiki/Fries-Museum) | Fashion collection | YES | YES | DONE | fries_museum |
 | [Gemeentearchief Schouwen-Duiveland](https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Schouwen-Duiveland) | Genealogical data | NO | NO | |
 | [Gemeentearchief Zaanstad](https://github.com/openstate/open-cultuur-data/wiki/Gemeentearchief-Zaanstad) | Works of Peter de Rijcke | NO | NO | BROKEN [#70](https://github.com/openstate/open-cultuur-data/pull/70) | zaanstad |
