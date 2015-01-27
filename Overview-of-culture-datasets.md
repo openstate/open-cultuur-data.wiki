@@ -35,7 +35,7 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Portraits-of-Allied-military) | Portraits of Allied military | NO | NO | | 
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | NO | NO | |
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regional-Archief-Nijmegen-Van-der-Grinten-collectie) |Architecture photos| NO|NO| | 
-| [Regionaal Archief Tilburg](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Tilburg) | Genealogy | NO | NO |
+| [Regionaal Archief Tilburg](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Tilburg) | Genealogy | YES | NO | [PULL #76](https://github.com/openstate/open-cultuur-data/pull/76)
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | [PULL #39](https://github.com/openstate/open-cultuur-data/pull/39) | 
 | [Rijksdienst voor het Cultureel Erfgoed](https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | |
 | [Rijksmuseum](https://github.com/openstate/open-cultuur-data/wiki/Rijksmuseum) | Collection database | YES | YES | DONE | rijksmuseum |
