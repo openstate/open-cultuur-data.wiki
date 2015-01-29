@@ -31,10 +31,10 @@ If you plan on working on a specific dataset, submit an issue mentioning yoursel
 | [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Open-Beelden) | Historical video’s | YES | YES | DONE | openbeelden |
 | [Ned. Instituut voor Beeld en Geluid](https://github.com/openstate/open-cultuur-data/wiki/Ned.-Instituut-voor-Beeld-en-Geluid) | Sounds of the Netherlands | NO | NO |  | |
 | Open Archieven | Genealogical data | YES | NEVER | DONE | openarchieven |
-| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Photos-of-the-KNBLO-march) | Photos of the KNBLO march | NO | NO | | 
+| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Photos-of-the-KNBLO-march) | Photos of the KNBLO march | REV | NO | [PULL #95](https://github.com/openstate/open-cultuur-data/pull/95) | 
 | [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Portraits-of-Allied-military) | Portraits of Allied military | NO | NO | | 
-| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | NO | NO | |
-| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regional-Archief-Nijmegen-Van-der-Grinten-collectie) |Architecture photos| NO|NO| | 
+| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Nijmegen---Historical-posters) | Historical posters | REV | NO | [PULL #95](https://github.com/openstate/open-cultuur-data/pull/95) |
+| [Regionaal Archief Nijmegen](https://github.com/openstate/open-cultuur-data/wiki/Regional-Archief-Nijmegen-Van-der-Grinten-collectie) |Architecture photos| REV | NO | [PULL 95](https://github.com/openstate/open-cultuur-data/pull/95) | 
 | [Regionaal Archief Tilburg](https://github.com/openstate/open-cultuur-data/wiki/Regionaal-Archief-Tilburg) | Genealogy | YES | NO | [PULL #76](https://github.com/openstate/open-cultuur-data/pull/76)
 | Rijksdienst voor het Cultureel Erfgoed | Image bank | REV | NO | [PULL #39](https://github.com/openstate/open-cultuur-data/pull/39) | 
 | [Rijksdienst voor het Cultureel Erfgoed](https://github.com/openstate/open-cultuur-data/wiki/RCE---Temminck-Groll) | Temminck Groll photos | NO | NO | |
